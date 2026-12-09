@@ -1,0 +1,462 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2023" xmlns:us-gaap="http://fasb.org/us-gaap/2023" xmlns:us-roles="http://fasb.org/us-roles/2023" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2022-03-31" xmlns:country="http://xbrl.sec.gov/country/2023" xmlns:srt="http://fasb.org/srt/2023" xmlns:HTZZ="http://hertz.com/20240826">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02C_US%2DGAAP%2D2023 -->
+<!-- Field: Set; Name: xdx; ID: xdx_03A_HTZZ_hertz.com_20240826 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04D_20240826_20240826 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001657853 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000004" name="dei:EntityCentralIndexKey">0001657853</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2024-08-262024-08-26_custom_TheHertzCorporationMember" id="Fact000009" name="dei:EntityCentralIndexKey">0000047129</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="htzz-20240826.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2024-08-26">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-26</xbrli:startDate>
+        <xbrli:endDate>2024-08-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-08-262024-08-26_custom_TheHertzCorporationMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="dei:LegalEntityAxis">HTZZ:TheHertzCorporationMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-26</xbrli:startDate>
+        <xbrli:endDate>2024-08-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-08-262024-08-26_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-26</xbrli:startDate>
+        <xbrli:endDate>2024-08-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-08-262024-08-26_us-gaap_WarrantMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:WarrantMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-26</xbrli:startDate>
+        <xbrli:endDate>2024-08-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 14pt Times New Roman, Times, Serif; visibility: hidden; border-collapse: collapse; width: 100%">
+<tr style="vertical-align: top; text-align: left">
+  <td style="width: 50%">CIK</td>
+  <td style="width: 50%"><span id="xdx_909_edei--EntityCentralIndexKey_dxH_c20240826__20240826__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zsQFqBEp8xi5">0000047129</span>
+
+</td></tr>
+</table>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b></b></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 12pt; margin-bottom: 3pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED
+STATES </b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION </b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM <span id="xdx_90D_edei--DocumentType_c20240826__20240826_zRLHMO99OM1d"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of the Securities
+Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported)
+<b>August 27, 2024 (<span id="xdx_90D_edei--DocumentPeriodEndDate_c20240826__20240826_zmw4hj4BsrT6"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">August 26, 2024</ix:nonNumeric></span>)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_908_edei--EntityRegistrantName_c20240826__20240826_zHjMAuPkzHie"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000012" name="dei:EntityRegistrantName">HERTZ GLOBAL HOLDINGS, INC.</ix:nonNumeric></span></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_909_edei--EntityRegistrantName_c20240826__20240826__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zrn3ah6cgz49"><ix:nonNumeric contextRef="From2024-08-262024-08-26_custom_TheHertzCorporationMember" id="Fact000013" name="dei:EntityRegistrantName">THE HERTZ CORPORATION</ix:nonNumeric></span></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 8pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_902_edei--EntityIncorporationStateCountryCode_c20240826__20240826_zLBkKjFMGQv6"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt-sec:stateprovnameen" id="Fact000014" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; width: 1%; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_900_edei--EntityFileNumber_c20240826__20240826_zVk4YPm1JXM2"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000015" name="dei:EntityFileNumber">001-37665</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; width: 1%; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_907_edei--EntityTaxIdentificationNumber_c20240826__20240826_z191CQnDcDx"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000016" name="dei:EntityTaxIdentificationNumber">61-1770902</ix:nonNumeric></span></b></span></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_904_edei--EntityIncorporationStateCountryCode_c20240826__20240826__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zKsoGbD816Hd"><ix:nonNumeric contextRef="From2024-08-262024-08-26_custom_TheHertzCorporationMember" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90F_edei--EntityFileNumber_c20240826__20240826__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zQJxHZebKwpg"><ix:nonNumeric contextRef="From2024-08-262024-08-26_custom_TheHertzCorporationMember" id="Fact000018" name="dei:EntityFileNumber">001-07541</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_901_edei--EntityTaxIdentificationNumber_c20240826__20240826__dei--LegalEntityAxis__custom--TheHertzCorporationMember_z68ZMyxS1X9k"><ix:nonNumeric contextRef="From2024-08-262024-08-26_custom_TheHertzCorporationMember" id="Fact000019" name="dei:EntityTaxIdentificationNumber">13-1938568</ix:nonNumeric></span></b></span></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt">(State or other jurisdiction of incorporation)</span></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Commission File</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Number)</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: right"></p></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt">(I.R.S. Employer Identification No.)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90E_edei--EntityAddressAddressLine1_c20240826__20240826_zNyb9wmMNWPh"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000020" name="dei:EntityAddressAddressLine1">8501 Williams Road</ix:nonNumeric></span></b>&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_908_edei--EntityAddressCityOrTown_c20240826__20240826_zDtuv7NHoTI4"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000021" name="dei:EntityAddressCityOrTown">Estero</ix:nonNumeric></span>, <span id="xdx_90F_edei--EntityAddressStateOrProvince_c20240826__20240826_zEYNjHPIQf37"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt-sec:stateprovnameen" id="Fact000022" name="dei:EntityAddressStateOrProvince">Florida</ix:nonNumeric></span> <span id="xdx_900_edei--EntityAddressPostalZipCode_c20240826__20240826_zDxeim3cWtR1"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000023" name="dei:EntityAddressPostalZipCode">33928</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_901_edei--CityAreaCode_c20240826__20240826_zqECpHRSXSq6"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000024" name="dei:CityAreaCode">239</ix:nonNumeric></span> <span id="xdx_903_edei--LocalPhoneNumber_c20240826__20240826_zspXBZ4mxJA5"><ix:nonNumeric contextRef="AsOf2024-08-26" id="Fact000025" name="dei:LocalPhoneNumber">301-7000</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Address, including Zip Code, and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">telephone number, including area code,</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">of registrant's principal executive offices)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Former name, former address and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">former fiscal year, if changed since last report.)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form 8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_905_edei--WrittenCommunications_c20240826__20240826_z2ZlRI4CwJNf"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:booleanfalse" id="Fact000026" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></td><td>Written communications pursuant to Rule 425 under the Securities
+Act (17 CFR 230.425)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.25in; text-align: justify; text-indent: -0.25in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_909_edei--SolicitingMaterial_c20240826__20240826_zrFdLGXbitUd"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:booleanfalse" id="Fact000027" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></td><td>Soliciting material pursuant to Rule 14a-12 under the Exchange
+Act (17 CFR 240.14a-12)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.25in; text-align: justify; text-indent: -0.25in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_906_edei--PreCommencementTenderOffer_c20240826__20240826_zjOyFN06xf5a"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:booleanfalse" id="Fact000028" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></td><td>Pre-commencement communications pursuant to Rule 14d-2(b) under
+the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.25in; text-align: justify; text-indent: -0.25in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_904_edei--PreCommencementIssuerTenderOffer_c20240826__20240826_zeNpFfOsnWz6"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:booleanfalse" id="Fact000029" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></td><td>Pre-commencement communications pursuant to Rule 13e-4(c) under
+the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Securities registered pursuant to Section 12(b)
+of the Act:</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 8pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: black 1pt solid; text-align: center"><span style="font-size: 10pt"><b>Title of Each Class</b></span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: black 1pt solid">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Trading</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Symbol(s)</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: black 1pt solid">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Name of Each Exchange </b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>on which Registered</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p></td></tr>
+  <tr>
+    <td style="vertical-align: bottom; width: 20%"><span style="font-size: 10pt">Hertz Global Holdings, Inc.</span></td>
+    <td style="vertical-align: bottom; width: 2%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: bottom; width: 35%; text-align: center"><span style="font-size: 10pt"><span id="xdx_905_edei--Security12bTitle_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_z3NzeY9SMkEe"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_CommonStockMember" id="Fact000030" name="dei:Security12bTitle">Common Stock par value $0.01 per share</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom; width: 2%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: bottom; width: 15%; text-align: center"><span style="font-size: 10pt"><span id="xdx_904_edei--TradingSymbol_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zFnHcbFEVOcf"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_CommonStockMember" id="Fact000031" name="dei:TradingSymbol">HTZ</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom; width: 2%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top; width: 24%"><span style="font-size: 10pt"><span id="xdx_90A_edei--SecurityExchangeName_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zCblTIuCFRVd"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" id="Fact000032" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">Hertz Global Holdings, Inc.</span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt"><span id="xdx_903_edei--Security12bTitle_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_z3IBA3z7dIqa"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_WarrantMember" id="Fact000033" name="dei:Security12bTitle">Warrants to purchase common stock</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt"><span id="xdx_902_edei--TradingSymbol_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zYbyfw6OYZe2"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_WarrantMember" id="Fact000034" name="dei:TradingSymbol">HTZWW</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top"><span style="font-size: 10pt"><span id="xdx_90F_edei--SecurityExchangeName_c20240826__20240826__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zQoyhneTzbA4"><ix:nonNumeric contextRef="From2024-08-262024-08-26_us-gaap_WarrantMember" format="ixt-sec:exchnameen" id="Fact000035" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">The Hertz Corporation</span></td>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">None</span></td>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: bottom; text-align: center"><span style="font-size: 10pt">None</span></td>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">None</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Indicate by check mark whether the registrant
+is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the
+Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Emerging growth company <span id="xdx_906_edei--EntityEmergingGrowthCompany_c20240826__20240826_z1A6BaCaEUR"><ix:nonNumeric contextRef="AsOf2024-08-26" format="ixt:booleanfalse" id="Fact000036" name="dei:EntityEmergingGrowthCompany">&#9744;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">If an emerging growth company, indicate by check
+mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting
+standards provided pursuant to Section 13(a) of the Exchange Act. &#9744;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 3pt; margin-bottom: 12pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item
+5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of
+Certain Officers.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">On August 26, 2024, the Board of Directors of Hertz Global Holdings,
+Inc. (the &#8220;Company&#8221;) increased the size of the Board of Directors from 9 to 11 and elected Mr. Francis Blake and Ms. Lucy
+Clark Dougherty to serve as directors of the Company, effective August 27, 2024, to fill such vacancies.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Upon their appointment as non-employee members of the Board, Mr. Blake
+and Ms. Clark Dougherty will each receive the standard compensation paid to non-employee members of the Board under the Company&#8217;s
+Amended and Restated Directors' Compensation Policy dated February 15, 2023, consisting of (i) an annual grant of restricted stock units
+with a value of $175,000 and (ii) an annual cash retainer of $100,000, in each case subject to their continued service as a director.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Each of Mr. Blake and Ms. Clark Dougherty has entered into an indemnification
+agreement with the Company in the form filed with the Securities and Exchange Commission.as Exhibit 10.10 to the Annual Report on Form
+10-K filed on February 23, 2022, which is incorporated by reference herein in its entirety.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">There are no arrangements or understandings between Mr. Blake and any
+other person pursuant to which he was elected as a director. Mr. Blake has not entered into or proposed to enter into any transactions
+required to be reported under Item 404(a) of Regulation S-K.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">There are no arrangements or understandings between Ms. Clark Dougherty
+and any other person pursuant to which she was elected as a director. Ms. Clark Dougherty has not entered into or proposed to enter into
+any transactions required to be reported under Item 404(a) of Regulation S-K.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Item 9.01 Exhibits.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">(d) Exhibits</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 8pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 10%"><span style="font-size: 10pt"><b>Exhibit</b></span></td>
+    <td style="width: 1%"><span style="font-size: 10pt"><b>&#160;</b></span></td>
+    <td style="width: 89%"><span style="font-size: 10pt"><b>&#160;</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="border-bottom: black 1pt solid"><span style="font-size: 10pt"><b>Number</b></span></td>
+    <td><span style="font-size: 10pt"><b>&#160;</b></span></td>
+    <td style="border-bottom: black 1pt solid"><span style="font-size: 10pt"><b>Title</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-size: 10pt"><a href="dp217109_ex9901.htm">99.1</a></span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt"><a href="dp217109_ex9901.htm">Press Release, dated August 27, 2024</a></span></td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-size: 10pt">104.1</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">Cover Page Interactive Data File (Embedded within the Inline XBRL document)</span></td></tr>
+  </table>
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+<p style="border-bottom: black 1pt solid; font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">2</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">SIGNATURE</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Pursuant to the requirements of the Securities Exchange Act of 1934,
+each registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 8pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td colspan="2" style="vertical-align: top">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">HERTZ GLOBAL HOLDINGS, INC.</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">THE HERTZ CORPORATION</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td colspan="2" style="vertical-align: top"><span style="font-size: 10pt">(each, a Registrant)</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="width: 49%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="width: 5%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="width: 46%"><span style="font-size: 10pt">&#160;</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td>
+    <td><span style="font-size: 10pt">&#160;</span></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">By:</span></td>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom"><span style="font-size: 10pt">/s/ SCOTT M. HARALSON</span></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">Name: </span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">Scott M. Haralson</span></td></tr>
+  <tr>
+    <td style="vertical-align: bottom"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">Title:</span></td>
+    <td style="vertical-align: top"><span style="font-size: 10pt">Executive Vice President and Chief Financial Officer</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Date: August 27, 2024</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="border-left: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">3</p>
+
+<p style="border-bottom: black 1pt solid; font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kdFOwjAUhp+AdzhZvCTQVVGzO10QjWAWWNDbsh1kYetZTjsE38i3tN0gegFNk6b5/+/857RB0A8m9FSUyPDxOJ9CilVdKoswxzUy6gydI355jcCdc/wsjGWlbXs9gTE5Bh0zGsjrlRNa664wmEcg7ofydihvQNxFcgTJLOh5PSa9LnLUtlAlKJ1DwlRzgVbxoauQqj1pqg5t1BLZFKQjCAeik39AilDCG+3UF/HWwHQaB71+u3rBhKmpnWu8t6g9CeMSKxdnOvpvt91kjbFURe+K/XAmpaThbKMMutEq0gtL2XaG1QrZmUMhZSgejn2cGLAE9ZGCrMXAeO5Mzr+qieKlKhsUAxEmyIuNYryQ1FHQYlArhp0H4cqjULt/MB4+E5du8BnZfsfENbGy7jkuRJzgXydUoB8= -->
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>

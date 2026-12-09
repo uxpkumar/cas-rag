@@ -1,0 +1,772 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2024" xmlns:ref="http://www.xbrl.org/2006/ref" xmlns:us-gaap="http://fasb.org/us-gaap/2024" xmlns:us-roles="http://fasb.org/us-roles/2024" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2022-03-31" xmlns:country="http://xbrl.sec.gov/country/2024" xmlns:srt="http://fasb.org/srt/2024" xmlns:AGBAW="http://agba.com/20240830">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02D_US%2DGAAP%2D2024 -->
+<!-- Field: Set; Name: xdx; ID: xdx_03E_AGBAW_agba.com_20240830 -->
+<!-- Field: Set; Name: xdx; ID: xdx_048_20240830_20240830 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001769624 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000004" name="dei:EntityCentralIndexKey">0001769624</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-08-30" id="xdx2ixbrl0012" name="dei:EntityIncorporationStateCountryCode">D8</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-08-30" id="xdx2ixbrl0014" name="dei:EntityTaxIdentificationNumber">00-0000000</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-08-30" id="xdx2ixbrl0019" name="dei:EntityAddressPostalZipCode">00000</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="agbaw-20240830.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2024-08-30">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-30</xbrli:startDate>
+        <xbrli:endDate>2024-08-30</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-08-302024-08-30_custom_OrdinaryShares0.001ParValueMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">AGBAW:OrdinaryShares0.001ParValueMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-30</xbrli:startDate>
+        <xbrli:endDate>2024-08-30</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-08-302024-08-30_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">AGBAW:WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-08-30</xbrli:startDate>
+        <xbrli:endDate>2024-08-30</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; text-align: center; background-color: white"><span style="text-transform: uppercase"><b>UNITED
+STATES</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>SECURITIES AND EXCHANGE
+COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>Form&#160;<span id="xdx_90E_edei--DocumentType_c20240830__20240830_zaCeYODddoWa"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>Current Report<br/>
+Pursuant to Section 13 or 15(d) of the<br/>
+Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b><span id="xdx_903_edei--DocumentPeriodEndDate_c20240830__20240830_zAgRp0qyLh44"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">August 30, 2024</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">Date of Report (Date of
+earliest event reported)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b><span style="text-decoration: underline"><span id="xdx_90D_edei--EntityRegistrantName_c20240830__20240830_znM8epQxrDu7"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000011" name="dei:EntityRegistrantName">AGBA GROUP HOLDING
+LIMITED</ix:nonNumeric></span></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">(Exact Name of Registrant
+as Specified in its Charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="border-bottom: black 1.5pt solid; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90F_edei--EntityIncorporationStateCountryCode_dxL_c20240830__20240830_z0SDCtl605Dg" title="::XDX::D8"><span style="-sec-ix-hidden: xdx2ixbrl0012">British Virgin Islands</span></span></b></span></td>
+    <td style="width: 2%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_909_edei--EntityFileNumber_c20240830__20240830_zRn8vBDGSHwh"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000013" name="dei:EntityFileNumber">001-38909</ix:nonNumeric></span></b></span></td>
+    <td style="width: 2%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_905_edei--EntityTaxIdentificationNumber_dxL_c20240830__20240830_zk0UXNx6cje7" title="::XDX::00-0000000"><span style="-sec-ix-hidden: xdx2ixbrl0014">N/A</span></span></b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(State or other jurisdiction<br/>
+of incorporation)</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Commission File Number)</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(I.R.S. Employer<br/>
+Identification No.)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; background-color: white">
+  <tr>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: top; width: 49%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_906_edei--EntityAddressAddressLine1_c20240830__20240830_zXosia4MLVdh"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000015" name="dei:EntityAddressAddressLine1">AGBA
+    Tower</ix:nonNumeric></span><br/> <span id="xdx_902_edei--EntityAddressAddressLine2_c20240830__20240830_ziMmzRP6i9tc"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000016" name="dei:EntityAddressAddressLine2">68 Johnston Road</ix:nonNumeric></span><br/> <span id="xdx_90C_edei--EntityAddressCityOrTown_c20240830__20240830_z7h5nodbUjkb"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000017" name="dei:EntityAddressCityOrTown">Wan
+    Chai</ix:nonNumeric></span>, <span id="xdx_906_edei--EntityAddressCountry_c20240830__20240830_zSYwbcp0HJ8b"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt-sec:countrynameen" id="Fact000018" name="dei:EntityAddressCountry">Hong Kong</ix:nonNumeric></span> SAR</b></span></td>
+    <td style="width: 2%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: bottom; width: 49%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90B_edei--EntityAddressPostalZipCode_dxL_c20240830__20240830_zpwHX59zMdwj" title="::XDX::00000"><span style="-sec-ix-hidden: xdx2ixbrl0019">N/A</span></span></b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Address of Principal Executive Offices)</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Zip Code)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">Registrant&#8217;s telephone
+number, including area code:&#160;<b>+<span id="xdx_901_edei--CityAreaCode_c20240830__20240830_zvdqZoBvinqj"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000020" name="dei:CityAreaCode">852</ix:nonNumeric></span>&#160;<span id="xdx_90D_edei--LocalPhoneNumber_c20240830__20240830_zFzp1rnpzZ3f"><ix:nonNumeric contextRef="AsOf2024-08-30" id="Fact000021" name="dei:LocalPhoneNumber">3601 8363</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>N/A</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">(Former name or former
+address, if changed since last report)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">Check the appropriate
+box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following
+provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--WrittenCommunications_c20240830__20240830_zDTCSJZAtLS1"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleanfalse" id="Fact000022" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Written
+communications pursuant to Rule 425 under the Securities Act</span></td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--SolicitingMaterial_c20240830__20240830_zbhdQXtU99Kk"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleanfalse" id="Fact000023" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Soliciting
+material pursuant to Rule 14a-12 under the Exchange Act</span></td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--PreCommencementTenderOffer_c20240830__20240830_zQQxpGGImo85"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Pre-commencement
+communications pursuant to Rule 14d-2(b) under the Exchange Act</span></td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--PreCommencementIssuerTenderOffer_c20240830__20240830_zjOXvYlL47b4"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleanfalse" id="Fact000025" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Pre-commencement
+communications pursuant to Rule 13e-4(c) under the Exchange Act</span></td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">Securities registered pursuant to Section
+12(b) of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: black 1.5pt solid; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Title of each class</b></span></td>
+    <td style="width: 2%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Trading Symbol(s)</b></span></td>
+    <td style="width: 2%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Name of each exchange on which registered</b></span></td></tr>
+  <tr style="vertical-align: top; background-color: #CCEEFF">
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--Security12bTitle_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_zcoN15K53zZ"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_OrdinaryShares0.001ParValueMember" id="Fact000026" name="dei:Security12bTitle">Ordinary Shares, $0.001 par value</ix:nonNumeric></span></span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--TradingSymbol_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_zogRiokkJkv2"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_OrdinaryShares0.001ParValueMember" id="Fact000027" name="dei:TradingSymbol">AGBA</ix:nonNumeric></span></span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--SecurityExchangeName_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_z0j3zTbjTOMd"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_OrdinaryShares0.001ParValueMember" format="ixt-sec:exchnameen" id="Fact000028" name="dei:SecurityExchangeName">NASDAQ</ix:nonNumeric></span>&#160;Capital Market</span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_903_edei--Security12bTitle_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zZHDEIQlByK9"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" id="Fact000029" name="dei:Security12bTitle">Warrants, each warrant exercisable for one-half of one Ordinary Share for $11.50 per full share</ix:nonNumeric></span></span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_907_edei--TradingSymbol_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zSVyEPpEz0U5"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" id="Fact000030" name="dei:TradingSymbol">AGBAW</ix:nonNumeric></span></span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_909_edei--SecurityExchangeName_c20240830__20240830__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zGh4oZNClgoa"><ix:nonNumeric contextRef="From2024-08-302024-08-30_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" format="ixt-sec:exchnameen" id="Fact000031" name="dei:SecurityExchangeName">NASDAQ</ix:nonNumeric></span>&#160;Capital Market</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">Indicate by check mark
+whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR &#167;230.405) or Rule
+12b-2 of the Securities Exchange Act of 1934 (17 CFR &#167;240.12b-2).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">Emerging growth company&#160;<span id="xdx_90A_edei--EntityEmergingGrowthCompany_c20240830__20240830_zlGJ3hY8nnpk"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleantrue" id="Fact000032" name="dei:EntityEmergingGrowthCompany">&#9746;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">If an emerging growth
+company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or
+revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.&#160;<span id="xdx_90E_edei--EntityExTransitionPeriod_c20240830__20240830_zQxU7x61FPbg"><ix:nonNumeric contextRef="AsOf2024-08-30" format="ixt:booleanfalse" id="Fact000033" name="dei:EntityExTransitionPeriod">&#9744;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white"></p>
+
+<!-- Field: Page; Sequence: 1; Options: NewSection -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 1.01 Entry into a Material Definitive Agreement</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>&#160;</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i><span style="text-decoration: underline">Amended And Restated Merger Agreement</span></i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">As previously disclosed, on April 16, 2024, AGBA
+Group Holding Limited, a British Virgin Islands business company (&#8220;<b>AGBA</b>&#8221; or &#8220;<b>Parent</b>&#8221;), entered into
+that certain Agreement and Plan of Merger (the &#8220;<b>Original Merger Agreement</b>&#8221;), by and between AGBA, its wholly owned
+subsidiary AGBA Social Inc. (&#8220;<b>Merger Sub</b>&#8221;), Triller Corp., a Delaware corporation (&#8220;<b>Triller</b>&#8221; or
+the &#8220;<b>Company</b>&#8221;) and Bobby Sarnevesht, solely as representative of the Triller stockholders.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On August 30, 2024, the parties further entered
+into an Amended and Restated Merger Agreement (as amended and restated, the &#8220;<b>Merger Agreement</b>&#8221;). The Merger Agreement
+amends, restates and supersedes the Original Merger Agreement.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Subsequent to the signing of the Original Merger
+Agreement, on April 18, 2024, Triller Hold Co LLC, a Delaware limited liability (&#8220;<b>Triller LLC</b>&#8221;) and Triller have effectuated
+a reorganization (the &#8220;<b>Triller Reorganization</b>&#8221;), as a result of which Triller became the 100% owner of Triller LLC.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Pursuant to the Merger Agreement, (a) AGBA
+will domesticate to the United States as a Delaware corporation (the &#8220;<b>AGBA Domestication</b>&#8221;), pursuant to which,
+among other things, all AGBA ordinary shares, par value $0.001 per share (&#8220;<b>AGBA Ordinary Shares</b>&#8221;) will
+automatically convert into the same number of shares Delaware Parent Common Stock, as defined below (AGBA, when domesticated as a
+Delaware corporation, is sometimes referred to as &#8220;<b>Delaware Parent</b>&#8221;) and (b) after giving effect to the Triller
+Reorganization and the AGBA Domestication, Merger Sub will be merged into Triller (the &#8220;<b>Merger</b>), with Triller surviving
+the Merger and becoming a wholly owned subsidiary of Delaware Parent. As a result of the Merger, AGBA, as Delaware Parent shall
+change its name to &#8220;Triller Group Inc.&#8221; and expects to change its Nasdaq ticker to &#8220;ILLR.&#8221;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">Consideration</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The merger consideration provided for in the Merger
+Agreement (the &#8220;<b>Merger Consideration</b>&#8221;) will be an aggregate of 441,620,209 shares of Delaware Parent common stock,
+par value $0.001 per share (&#8220;<b>Delaware Parent Common Stock</b>&#8221;). Delaware Parent (i) will issue 299,897,852 shares of Delaware
+Parent Common Stock to the current common stockholders of the Company, (ii) will issue 37,702,230 shares of preferred stock to the current
+preferred stockholders of the Company (the holders of the Company&#8217;s common and preferred stock are referred to together as the &#8220;<b>Stockholders</b>&#8221;),
+and (iii) will convert all existing Company restricted stock units into 54,020,128 Delaware Parent restricted stock units; and Delaware
+Parent also will reserve an aggregate of 54,020,128 shares of Delaware Parent Common Stock for future issuance upon the vesting of such
+restricted stock units. <span style="font-family: Times New Roman, Times, Serif">A total of 50,000,000 shares of Delaware Parent Common
+Stock will be held in escrow as reserved shares, which shall be applied toward future settlement of certain Triller legal and financial
+obligations.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Merger Agreement also provides that Bobby
+Sarnevesht, Triller&#8217;s Executive Chairman and Chief Executive Officer, will be named as a director of Delaware Parent.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">The Closing</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">AGBA and the Company have agreed that the closing
+of the Merger (the &#8220;<b>Closing</b>&#8221;) shall occur as soon as possible, subject to regulatory clearance, approval by AGBA&#8217;s
+shareholders and the other closing conditions provided for in the Merger Agreement and summarized below.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i></i></p>
+
+<!-- Field: Page; Sequence: 2; Options: NewSection; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font: normal 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->1<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">Representations and Warranties</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">In the Merger Agreement, the Company makes certain
+representations and warranties (with certain exceptions set forth in the disclosure schedules to the Merger Agreement) relating to, among
+other things: (1) Organization and Good Standing; Books and Records; (2) Authority and Enforceability; (3) Capitalization, Stock Rights,
+Consideration Spreadsheet and Subsidiaries; (4) No Approvals, No Conflicts; (5) Financial Statements, No Undisclosed Liabilities; (6)
+Absence of Certain Changes or Events; (7) Property; (8) Labor and Employment Matters, Nondisclosure and Non-Competition Agreements; (9)
+Employee Benefit Plans; (10) Intellectual Property; (11) Contracts; (12) Claims, Legal Proceedings, and Orders; (13) Corporation Permits,
+Compliance with Laws; (14) Environmental Compliance; (15) Taxes; (16) Tax Consequences; (17) Related Party Interests; (18) Insurance;
+(19) Brokers or Finders; (20) Bank Accounts; (21) Customers and Suppliers; and (22) Full Disclosure.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">In the Merger Agreement, AGBA makes certain representations
+and warranties relating to, among other things: (1) Organization and Good Standing; (2) Authority and Enforceability; (3) Capitalization;
+(4) Brokers; (5) No Approvals; No Conflicts; and (6) Full Disclosure.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The representations and warranties of the parties
+expire as of the Closing.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">Conduct Prior to Closing; Covenants Pending
+Closing</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Company has agreed to operate its business
+in the ordinary course, consistent with past practices, prior to the closing of the transactions contemplated by the Merger Agreement
+(with certain exceptions) and not to take certain specified actions without the prior written consent of AGBA.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Merger Agreement also contains customary pre-closing
+covenants.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">Conditions to Closing</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>Company&#8217;s Conditions to Closing</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The obligations of the Company to consummate the
+transactions contemplated by the Merger Agreement are conditioned upon each of the following, among other things: (1) the representations
+and warranties of AGBA and Merger Sub being, if qualified as to materiality, true and correct in all respects, and, if not so qualified,
+true and correct in all material respects, on and as of the date of the Merger Agreement and the closing date of the transactions; (2)
+AGBA and Merger Sub complying with all of its obligations under the Merger Agreement in all material respects; (3) the consummation of
+the transactions being permitted by applicable law to which AGBA, Merger Sub, or the Company is subject; (4) closing deliveries having
+been delivered to the Company by AGBA, including among other things, customary closing certificates, certificate of merger executed by
+Merger Sub; the certificate of discontinuance, executed Operative Documents (as defined below); and (5) no third party approvals being
+anticipated by the parties.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>AGBA and Merger Sub&#8217;s Conditions to Closing</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The obligations of AGBA and Merger Sub to consummate
+the transactions contemplated by the Merger Agreement are conditioned upon each of the following, among other things: (1) the representations
+and warranties of the Company being, if qualified as to materiality, true and correct in all respects, and, if not so qualified, true
+and correct in all material respects, on and as of the date of the Merger Agreement and the closing date of the transactions; (2) the
+Company complying with all of its obligations under the Merger Agreement in all material respects; (3) the consummation of the transactions
+being permitted by applicable law to which AGBA, Merger Sub, or the Company is subject; (4) there having been no material adverse effect
+to the Company; (5) no order having been issued by any court, regulatory or governmental body limiting the consummation of the Merger
+or AGBA&#8217;s ownership, conduct, or operation of the Company&#8217;s business following the Closing; (6) the Company having delivered
+to AGBA written evidence the Stockholders are accredited investors, as such term is defined in SEC Regulation D; and no more than 35 Stockholders
+shall have failed to deliver such written evidence; (7) no third party approvals being anticipated by the parties; and (8) closing deliveries
+having been delivered to AGBA by the Company, including among other things, customary closing certificates, third party consents, final
+closing consideration spreadsheet, written resignation of each director and officer of the Company, statement certifying interests in
+the Company do not constitute &#8220;United States real property interests&#8221;, written consents evidencing the stockholder approval,
+Operative Documents (as defined below), and certificate of merger executed by the Company.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i></i></p>
+
+<!-- Field: Page; Sequence: 3; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font: normal 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->2<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i><span style="text-decoration: underline">Termination</span></i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Merger Agreement may be terminated at any
+time prior to the Closing by:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(a)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">the written consent of AGBA and the Company;</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(b)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">AGBA, if AGBA reasonably concludes in good faith that any of AGBA and Merger Sub&#8217;s Conditions to closing is or becomes impossible to satisfy (other than solely as a result of any breach of the Merger Agreement by AGBA);</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(c)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">AGBA, in the event of a breach by the Company of any representation, warranty, covenant, or agreement contained in the Merger Agreement and the other agreements, documents, and certificates referenced in the Merger Agreement to be executed and delivered on the Agreement Date or prior to or at the Closing (collectively, the &#8220;<b>Operative Documents</b>&#8221;) that has not been cured or is not curable by the Company within 15 days after AGBA delivers notice to the Company regarding such breach;</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(d)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">the Company, in the event of a breach by AGBA of any representation, warranty, covenant, or agreement contained herein or in any Operative Document that has not been cured or is not curable by AGBA within 15 days after the Company delivers notice to AGBA regarding such breach;</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(e)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">the Company if AGBA experiences a material adverse effect, or by AGBA if the Company experiences a material adverse effect; or</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 0%">&#160;</td>
+    <td style="width: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(f)</span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">AGBA, if the Company has not provided the notices required pursuant to Section 4.10 no later than five business days after the Agreement Date.</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>Lock-Ups</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Of the 299,897,852 shares of Delaware Parent Common
+Stock to be issued to the Stockholders at the Closing, holders of an aggregate of 285,082,183 shares of Delaware Parent Common Stock will
+be bound by a standard lock-up covenant as to those shares for a period of 165 days after the date of Closing.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">All shares of Delaware Parent Preferred Stock
+to be issued to the Stockholders at the Closing will be bound by a standard lock-up covenant for a period of 12 months after the date
+of Closing. Furthermore, after the one year anniversary, holders of Delaware Parent Preferred Stock will only be permitted to convert
+an amount equal to two percent (2%) of the total number of shares of Delaware Parent Preferred Stock on a monthly basis. Shares converted
+into Delaware Parent Common Stock shall be free of any lock-up restrictions.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The foregoing description of the Merger Agreement
+does not purport to be complete and is qualified in its entirety by the terms and conditions of the actual agreement, a copy of which
+is included as Exhibit 2.1 to this Current Report on Form 8-K, and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i><span style="text-decoration: underline">Related Agreements</span></i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>Super Voting Agreement</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Immediately prior to the Closing, Delaware Parent will issue an aggregate
+of 37,496 shares of super voting Series B Preferred Stock to Green Nature Limited (&#8220;<b>GNL</b>&#8221;), the holder of the Delaware
+Parent Series B Preferred Shares and an affiliate of AGBA&#8217;s current majority shareholder, which shares shall give GNL approximately
+65% of the total voting power of all voting shares of Delaware Parent. At the Closing, GNL and the Company will enter into a voting agreement
+(the &#8220;<b>Voting Agreement</b>&#8221;) so as to provide that GNL will vote its Series B Preferred Shares in favor of electing Mr.
+Sarnevesht as a director of Delaware Parent through December 31, 2025.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 4; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font: normal 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->3<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The foregoing description of the Super Voting
+Agreement does not purport to be complete and is qualified in its entirety by the terms and conditions of the actual agreement. A form
+of the Super Voting Agreement is included as Exhibit 10.1 to this Current Report on Form 8-K, and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Item 7.01 Regulation FD Disclosure</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On September 3, 2024, AGBA and Triller issued
+a press release announcing the execution of the Merger Agreement. Attached hereto as Exhibit 99.1 and incorporated into this Item 7.01
+by reference is the copy of the press release.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The information contained in the press release
+is summary information that is intended to be considered in the context of AGBA&#8217;s SEC filings and other public announcements that
+AGBA may make, by press release or otherwise, from time to time.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The information in this Item 7.01 (including Exhibit
+99.1) is being furnished and shall not be deemed to be filed for purposes of Section 18 of the Exchange Act, or otherwise be subject to
+the liabilities of that section, nor shall it be deemed to be incorporated by reference in any filing under the Securities Act of 1933,
+as amended, or the Exchange Act.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>IMPORTANT NOTICES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>&#160;</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>Important Notice Regarding Forward-Looking
+Statements</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This Current Report on Form 8-K contains certain
+&#8220;forward-looking statements&#8221; within the meaning of the Securities Act of 1933 and the Securities Exchange Act of 1934, both
+as amended. Statements that are not historical facts, including statements about the pending transactions described above, and the parties&#8217;
+perspectives and expectations, are forward-looking statements. Such statements include, but are not limited to, statements regarding the
+proposed transaction, including the anticipated initial enterprise value and post-closing equity value, the benefits of the proposed transaction,
+integration plans, expected synergies and revenue opportunities, anticipated future financial and operating performance and results, including
+estimates for growth, the expected management and governance of the combined company, and the expected timing of the transactions. The
+words &#8220;expect,&#8221; &#8220;believe,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;plan&#8221; and similar expressions
+indicate forward-looking statements. These forward-looking statements are not guarantees of future performance and are subject to various
+risks and uncertainties, assumptions (including assumptions about general economic, market, industry and operational factors), known or
+unknown, which could cause the actual results to vary materially from those indicated or anticipated.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Such risks and uncertainties include, but are
+not limited to: (i) the risk that the Merger may not be completed in a timely manner or at all, which may adversely affect the price of
+AGBA&#8217;s securities; (ii) the failure to satisfy the conditions to the consummation of the Merger, including the approval of the Merger
+Agreement by the shareholders of AGBA; (iii) the occurrence of any event, change or other circumstance that could give rise to the termination
+of the Merger Agreement; (iv) the outcome of any legal proceedings that may be instituted against any of the parties to the Merger Agreement
+following the announcement of the entry into the Merger Agreement and proposed Merger; (v) the ability of the parties to recognize the
+benefits of the Merger Agreement and the proposed Merger; (vi) the lack of useful financial information for an accurate estimate of future
+capital expenditures and future revenue; (vii) statements regarding Triller&#8217;s industry and market size; (viii) financial condition
+and performance of Triller, including the anticipated benefits, the implied enterprise value, the expected financial impacts of the Merger,
+the financial condition, liquidity, results of operations, the products, the expected future performance and market opportunities of Triller;
+(ix) the impact from future regulatory, judicial, and legislative changes in Triller&#8217;s industry; (x) competition from larger technology
+companies that have greater resources, technology, relationships and/or expertise; and (xi) those factors discussed in AGBA&#8217;s filings
+with the SEC and those that will be contained in the definitive proxy statement relating to the Merger. You should carefully consider
+the foregoing factors and the other risks and uncertainties that will be described in the &#8220;Risk Factors&#8221; section of the definitive
+proxy statement and other documents to be filed by AGBA from time to time with the SEC. These filings identify and address other important
+risks and uncertainties that could cause actual events and results to differ materially from those contained in the forward-looking statements.
+Forward-looking statements speak only as of the date they are made. Readers are cautioned not to put undue reliance on forward-looking
+statements, and while AGBA and Triller may elect to update these forward-looking statements at some point in the future, they assume no
+obligation to update or revise these forward-looking statements, whether as a result of new information, future events or otherwise, subject
+to applicable law. Neither AGBA nor Triller gives any assurance that AGBA, or Triller, or the combined company, will achieve its expectations.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 5; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font: normal 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->4<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>Additional Information and Where to Find
+It</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">In connection with the Merger Agreement and the
+proposed Merger, AGBA intends to file relevant materials with the SEC, including a proxy statement, which will be mailed or otherwise
+disseminated to the shareholders of AGBA as of the record date established for voting on the proposed transactions contemplated by the
+Merger Agreement. AGBA may also file other relevant documents regarding the proposed Merger with the SEC. THIS CURRENT REPORT ON FORM
+8-K DOES NOT CONTAIN ALL THE INFORMATION THAT SHOULD BE CONSIDERED CONCERNING THE PROPOSED MERGER AND IS NOT INTENDED TO FORM THE BASIS
+OF ANY INVESTMENT DECISION OR ANY OTHER DECISION IN RESPECT OF THE MERGER. BEFORE MAKING ANY VOTING OR INVESTMENT DECISION, INVESTORS
+AND SECURITY HOLDERS OF AGBA ARE URGED TO READ THE DEFINITIVE PROXY STATEMENT AND ALL OTHER RELEVANT DOCUMENTS THAT ARE FILED OR WILL
+BE FILED WITH THE SEC IN CONNECTION WITH THE PROPOSED MERGER AS THEY BECOME AVAILABLE, INCLUDING ANY AMENDMENTS OR SUPPLEMENTS TO THESE
+DOCUMENTS, CAREFULLY AND IN THEIR ENTIRETY, BECAUSE THEY WILL CONTAIN IMPORTANT INFORMATION ABOUT THE PROPOSED MERGER.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Investors and security holders may obtain free
+copies of the definitive proxy statement (if and when available) and other documents that are filed or will be filed with the SEC by AGBA
+through the website maintained by the SEC at www.sec.gov. Copies of the documents filed with the SEC by AGBA will be available free of
+charge at: AGBA Group Holding Limited, AGBA Tower, 68 Johnston Road, Wan Chai, Hong Kong SAR, attention: Mr. Ng Wing Fai, Chief Executive
+Officer.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>&#160;</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>Participants in Solicitation</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">AGBA and Triller, and their respective directors
+and executive officers, may be deemed participants in the solicitation of proxies from AGBA&#8217;s shareholders in respect of the proposed
+Merger. AGBA&#8217;s shareholders and other interested persons may obtain more detailed information about the names and interests of these
+directors and officers in AGBA&#8217;s proxy statement, when it is filed with the SEC. Information about AGBA&#8217;s directors and executive
+officers and their ownership of AGBA ordinary shares is set forth in AGBA&#8217;s annual report on Form 10-K, filed with the SEC on March
+28, 2024. These documents can be obtained free of charge from the sources specified above and at the SEC&#8217;s web site at www.sec.gov.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>&#160;</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>No Offer or Solicitation</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This Current Report on Form 8-K is not a proxy
+statement or solicitation of a proxy, consent or authorization with respect to any securities or in respect of the transactions described
+above and shall not constitute an offer to sell or a solicitation of an offer to buy the securities of AGBA or the Company, nor shall
+there be any sale of any such securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior
+to registration or qualification under the securities laws of such state or jurisdiction. No offering of securities shall be made except
+by means of a prospectus meeting the requirements of Section 10 of the Securities Act of 1933, as amended, or an exemption therefrom.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white"><b>Item 9.01. Financial
+Statements and Exhibits.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(d)</span> <span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Exhibits.</span></p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: black 1.5pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Exhibit&#160;No.</b></span></td>
+    <td>&#160;</td>
+    <td style="border-bottom: black 1.5pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Description</b></span></td></tr>
+  <tr style="vertical-align: bottom; background-color: #CCEEFF">
+    <td style="width: 9%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">2.1</span></td>
+    <td style="width: 1%">&#160;</td>
+    <td style="width: 90%; text-align: justify"><a href="ea021317701ex2-1_agba.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Amended and Restated Merger Agreement dated August 30, 2024 by, among others, AGBA and Triller</span></a></td></tr>
+  <tr style="vertical-align: bottom; background-color: white">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">10.1</span></td>
+    <td>&#160;</td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><a href="ea021317701ex10-1_agba.htm">Form of Super Voting Agreement</a></span></td></tr>
+  <tr style="vertical-align: bottom; background-color: #CCEEFF">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.1</span></td>
+    <td>&#160;</td>
+    <td style="text-align: justify"><a href="ea021317701ex99-1_agba.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Press Release dated September 3, 2024</span></a></td></tr>
+  <tr style="vertical-align: bottom; background-color: white">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">104</span></td>
+    <td>&#160;</td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Cover Page Interactive Data File (embedded within the Inline XBRL document)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><span style="text-transform: uppercase"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><span style="text-transform: uppercase"><b></b></span></p>
+
+<!-- Field: Page; Sequence: 6; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font: normal 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->5<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><span style="text-transform: uppercase"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white"><span style="text-transform: uppercase"><b>SIGNATURE</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">Pursuant to the requirements
+of the Securities and Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; background-color: white; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="3"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>AGBA GROUP HOLDING LIMITED</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 60%">&#160;</td>
+    <td style="width: 4%">&#160;</td>
+    <td style="width: 5%">&#160;</td>
+    <td style="width: 31%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>By:</b></span></td>
+    <td colspan="2" style="border-bottom: black 1.5pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>/s/ Shu Pei Huang, Desmond</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name:&#160;</span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Shu Pei Huang, Desmond</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title:</span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Acting Group Chief Financial Officer</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td style="text-align: justify">&#160;</td>
+    <td style="text-align: justify">&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Dated: September 3, 2024</span></td>
+    <td>&#160;</td>
+    <td style="text-align: justify">&#160;</td>
+    <td>&#160;</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">6</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kU1uwjAQhU/AHUYRS0qdUBbNro0Cqgolooh2a5JJserY0Tjh50i9ZW2HCCG1kaWM/ebN9ywHwSiY65mQSPD5vF7ABqta8gZhjSUSqhxtR/LyGoP9r/FLmIa4avy2NybaetB6puNosrOCbz0Ig0UM7PGeRffRA7BJHE4hWwYDpydalaJA1QgugasCMtI1CWw4nbsJG37SSldnj9oiGaFVDOGYdfIPRCyM4E0f+FHTt4HFIgkGI/8NgjnptrZd6alB5ZyQSqwsznTu6/Jp8tY0uoo/OLnLmZTn+0udnpByYfhO4kzTSuGey3JV2mJFhVA27fuek9PCcDxlGdKsldKfLbHaIdnpIYuikD1dgveQEaDFwLHbAl5BUGoCrfDOsUCXroYeB362bxl6JNT2CUoLBeOUP651k9SwMWNhxmnLZftfxluYjTr0Lqg5wcH5esov9huxrw== -->
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>

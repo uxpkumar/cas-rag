@@ -1,0 +1,11 @@
+{
+  "version_pairs": 484,
+  "chains_with_pairs": 198,
+  "queries_total": 1368,
+  "by_kind": {
+    "historical": 484,
+    "current": 484,
+    "stable": 400
+  },
+  "median_edit_similarity": 87.04539816422724
+}

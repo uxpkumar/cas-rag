@@ -1,0 +1,754 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2023" xmlns:ref="http://www.xbrl.org/2006/ref" xmlns:us-gaap="http://fasb.org/us-gaap/2023" xmlns:us-roles="http://fasb.org/us-roles/2023" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2022-03-31" xmlns:country="http://xbrl.sec.gov/country/2023" xmlns:srt="http://fasb.org/srt/2023" xmlns:HTZ="http://hertz.com/20240626">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02C_US%2DGAAP%2D2023 -->
+<!-- Field: Set; Name: xdx; ID: xdx_033_HTZ_hertz.com_20240626 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04E_20240626_20240626 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001657853 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000004" name="dei:EntityCentralIndexKey">0001657853</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2024-06-262024-06-26_custom_TheHertzCorporationMember" id="Fact000009" name="dei:EntityCentralIndexKey">0000047129</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="htz-20240626.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2024-06-26">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-26</xbrli:startDate>
+        <xbrli:endDate>2024-06-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-262024-06-26_custom_TheHertzCorporationMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="dei:LegalEntityAxis">HTZ:TheHertzCorporationMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-26</xbrli:startDate>
+        <xbrli:endDate>2024-06-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-262024-06-26_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-26</xbrli:startDate>
+        <xbrli:endDate>2024-06-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-262024-06-26_us-gaap_WarrantMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:WarrantMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-26</xbrli:startDate>
+        <xbrli:endDate>2024-06-26</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; display: none; border-collapse: collapse; width: 100%">
+<tr style="vertical-align: top; text-align: left">
+  <td style="width: 50%">CIK:</td>
+  <td style="text-align: right; width: 50%"><span id="xdx_900_edei--EntityCentralIndexKey_dxH_c20240626__20240626__dei--LegalEntityAxis__custom--TheHertzCorporationMember_z3p2reZzfYI2">0000047129</span></td></tr>
+</table>
+
+<p style="margin: 0"></p>
+
+
+<p style="border-bottom: Black 3pt solid; margin: 0">&#160;</p>
+
+<p style="border-bottom: Black 1pt solid; margin: 0pt; padding-top: 0pt; padding-bottom: 2pt"></p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b>UNITED STATES</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b>SECURITIES AND
+EXCHANGE COMMISSION</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b>FORM <span id="xdx_908_edei--DocumentType_c20240626__20240626_zqAnvNoz74Nc"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of the Securities
+Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<b><span id="xdx_90F_edei--DocumentPeriodEndDate_c20240626__20240626_zggg1NOvXTH9"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">June 26, 2024</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b><span id="xdx_90A_edei--EntityRegistrantName_c20240626__20240626_zqTz5vBvv2m7"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000012" name="dei:EntityRegistrantName">HERTZ GLOBAL
+HOLDINGS, INC.</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b><span id="xdx_90B_edei--EntityRegistrantName_c20240626__20240626__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zXhxjQ9iB559"><ix:nonNumeric contextRef="From2024-06-262024-06-26_custom_TheHertzCorporationMember" id="Fact000013" name="dei:EntityRegistrantName">THE HERTZ CORPORATION</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: top; text-align: center; width: 33%"><b><span id="xdx_907_edei--EntityIncorporationStateCountryCode_c20240626__20240626_zhTn7HB8FIha"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt-sec:stateprovnameen" id="Fact000014" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: top; text-align: center; width: 34%"><b><span id="xdx_90A_edei--EntityFileNumber_c20240626__20240626_zhIWTWK1t5i3"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000015" name="dei:EntityFileNumber">001-37665</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: top; text-align: center; width: 33%"><b><span id="xdx_901_edei--EntityTaxIdentificationNumber_c20240626__20240626_zrETOzs1XGE8"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000016" name="dei:EntityTaxIdentificationNumber">61-1770902</ix:nonNumeric></span></b></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_90E_edei--EntityIncorporationStateCountryCode_c20240626__20240626__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zGxBhdk0qWOh"><ix:nonNumeric contextRef="From2024-06-262024-06-26_custom_TheHertzCorporationMember" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_909_edei--EntityFileNumber_c20240626__20240626__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zBsS8yhizQc6"><ix:nonNumeric contextRef="From2024-06-262024-06-26_custom_TheHertzCorporationMember" id="Fact000018" name="dei:EntityFileNumber">001-07541</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_903_edei--EntityTaxIdentificationNumber_c20240626__20240626__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zXbzoyxI2GC1"><ix:nonNumeric contextRef="From2024-06-262024-06-26_custom_TheHertzCorporationMember" id="Fact000019" name="dei:EntityTaxIdentificationNumber">13-1938568</ix:nonNumeric></span></b></td></tr>
+  <tr>
+    <td style="vertical-align: top">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(State or other jurisdiction of</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">incorporation)</p></td>
+    <td style="vertical-align: top; text-align: center">(Commission File Number)</td>
+    <td style="vertical-align: top; text-align: center">(I.R.S. Employer Identification No.)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_907_edei--EntityAddressAddressLine1_c20240626__20240626_zcKMBHfLvtV4"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000020" name="dei:EntityAddressAddressLine1">8501 Williams Road</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_902_edei--EntityAddressCityOrTown_c20240626__20240626_zhrGO9KM900l"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000021" name="dei:EntityAddressCityOrTown">Estero</ix:nonNumeric></span>, <span id="xdx_903_edei--EntityAddressStateOrProvince_c20240626__20240626_z7yk0WDrIHO7"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt-sec:stateprovnameen" id="Fact000022" name="dei:EntityAddressStateOrProvince">Florida</ix:nonNumeric></span> <span id="xdx_90F_edei--EntityAddressPostalZipCode_c20240626__20240626_zVYu7smz7UD6"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000023" name="dei:EntityAddressPostalZipCode">33928</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90E_edei--CityAreaCode_c20240626__20240626_zkeONCxOnpl5"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000024" name="dei:CityAreaCode">239</ix:nonNumeric></span> <span id="xdx_90E_edei--LocalPhoneNumber_c20240626__20240626_z5vdKDd164V2"><ix:nonNumeric contextRef="AsOf2024-06-26" id="Fact000025" name="dei:LocalPhoneNumber">301-7000</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Address, including Zip Code, and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">telephone number, including area code,</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">of registrant's principal executive offices)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Former name, former address and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">former fiscal year, if changed since last report.)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Check the appropriate box below if the Form 8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_904_edei--WrittenCommunications_c20240626__20240626_z6uPOvYtKxC"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:booleanfalse" id="Fact000026" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></span></td><td>Written communications pursuant to Rule 425 under the Securities
+Act (17 CFR 230.425)</td>
+</tr></table>
+
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_90E_edei--SolicitingMaterial_c20240626__20240626_zzDcbnVfqT68"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:booleanfalse" id="Fact000027" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></span></td><td>Soliciting material pursuant to Rule 14a-12 under the Exchange
+Act (17 CFR 240.14a-12)</td>
+</tr></table>
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_909_edei--PreCommencementTenderOffer_c20240626__20240626_zcWOoQNyVYNi"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:booleanfalse" id="Fact000028" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td>Pre-commencement communications pursuant to Rule 14d-2(b) under
+the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr></table>
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_908_edei--PreCommencementIssuerTenderOffer_c20240626__20240626_znJ0OAFG4qXg"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:booleanfalse" id="Fact000029" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td>Pre-commencement communications pursuant to Rule 13e-4(c) under
+the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Securities registered pursuant to Section 12(b)
+of the Act:</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td style="border-bottom: black 1pt solid; text-align: center"><b>Title of Each Class</b></td>
+    <td>&#160;</td>
+    <td style="border-bottom: black 1pt solid">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Trading&#160;</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Symbol(s) </b></p></td>
+    <td>&#160;</td>
+    <td style="border-bottom: black 1pt solid">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Name of Each Exchange on</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>which Registered</b></p></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>Hertz Global Holdings, Inc.</td>
+    <td>&#160;</td>
+    <td><span id="xdx_908_edei--Security12bTitle_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zdpSsLnhcBk7"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_CommonStockMember" id="Fact000030" name="dei:Security12bTitle">Common Stock Par value $0.01 per share</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td><span id="xdx_90E_edei--TradingSymbol_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_z1CPJc0PcvEi"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_CommonStockMember" id="Fact000031" name="dei:TradingSymbol">HTZ</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td><span id="xdx_90B_edei--SecurityExchangeName_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zE8GszGD0kG4"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" id="Fact000032" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top">Hertz Global Holdings, Inc.</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><span id="xdx_906_edei--Security12bTitle_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zJybfcJdOTsf"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_WarrantMember" id="Fact000033" name="dei:Security12bTitle">Warrants to purchase Common Stock Each exercisable for one share of Hertz Global Holdings, Inc.</ix:nonNumeric></span> common stock at an exercise price of $13.80 per share, subject to adjustment</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top"><span id="xdx_90E_edei--TradingSymbol_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zSUkY6CKrH55"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_WarrantMember" id="Fact000034" name="dei:TradingSymbol">HTZWW</ix:nonNumeric></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top"><span id="xdx_90A_edei--SecurityExchangeName_c20240626__20240626__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zmkoZ2wXvtx8"><ix:nonNumeric contextRef="From2024-06-262024-06-26_us-gaap_WarrantMember" format="ixt-sec:exchnameen" id="Fact000035" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>The Hertz Corporation</td>
+    <td>&#160;</td>
+    <td>None</td>
+    <td>&#160;</td>
+    <td>None</td>
+    <td>&#160;</td>
+    <td>None</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange
+Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Emerging growth company <span style="font-family: Times New Roman, Times, Serif"><span id="xdx_904_edei--EntityEmergingGrowthCompany_c20240626__20240626_zamtuZAyUMwg"><ix:nonNumeric contextRef="AsOf2024-06-26" format="ixt:booleanfalse" id="Fact000036" name="dei:EntityEmergingGrowthCompany">&#9744;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section 13(a) of the Exchange Act. <span style="font-family: Times New Roman, Times, Serif">&#9744;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td><span style="background-color: white"><b>Item 1.01</b></span></td>
+    <td>&#160;</td>
+    <td><b>Entry into a Material Definitive Agreement.</b></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><b>European ABS Amendments</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">On June 26, 2024, affiliates of The Hertz Corporation
+(&#8220;Hertz Corp.&#8221;), the primary operating company and wholly-owned indirect subsidiary of Hertz Global Holdings, Inc. (the &#8220;Company&#8221;
+or &#8220;Hertz Holdings&#8221;), entered into amendments to the securitization platform for financing activities relating to such affiliates&#8217;
+vehicle fleets in France, the Netherlands, Germany, Spain, and Italy (the &#8220;European ABS&#8221;) to (i) add and make eligible certain
+Belgian fleet assets to the securitization platform, and (ii) make certain other administrative amendments and revisions for the incorporation
+of the Belgian fleet assets (the &#8220;Amendments&#8221;). The aggregate maximum borrowings available under the European ABS will remain
+unchanged after giving effect to the additional Belgian fleet assets under the Amendments.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">Pursuant to the European ABS, International Fleet
+Financing No. 2 B.V. (the &#8220;IFF No. 2&#8221;), an indirect, special purpose subsidiary of Hertz Corp., is party to an issuer facility
+agreement originally dated September 25, 2018 between, among others, IFF No. 2, Hertz Europe Limited (as Administrator), BNPP Paribas
+Trust Corporation UK Limited (as Security Trustee), and Credit Agricole Corporate and Investment Bank (as Administrative Agent) (the &#8220;Issuer
+Facility Agreement&#8221;), which includes defined terms as set forth in a Master Definitions and Constructions Agreement (the &#8220;MDCA&#8221;).
+IFF No. 2&#8217;s proceeds from the Issuer Facility Agreement are made available on a revolving basis to certain special-purpose fleet
+subsidiaries of Hertz Corp. (the &#8220;Fleet Companies&#8221;) for their purchases of rental vehicles, and those vehicle fleets serve
+as the underlying collateral for the Issuer Facility Agreement. Certain of Hertz Corp.&#8217;s international operating subsidiaries lease
+the vehicles from the Fleet Companies for rental to customers. Hertz Corp. has guaranteed certain obligations of the international operating
+subsidiaries to the Fleet Companies pursuant to a Performance Guarantee and Indemnity Deed dated December 21, 2021 (the &#8220;Guarantee&#8221;).
+In connection with the Amendments, each of the Issuer Facility Agreement, the MDCA, and the Guarantee were amended effective as of June
+26, 2024.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The foregoing descriptions of the amendments to
+the Issuer Facility Agreement, the MDCA, and the Guarantee are qualified in their entirety by reference to Exhibits 10.1, 10.2, and 10.3,
+respectively, to this Current Report on Form 8-K, which are incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><b>First Lien Notes Indenture</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">On June 28, 2024, Hertz Corp. completed an offering
+of $750,000,000 aggregate principal amount of its 12.625% First Lien Senior Secured Notes due 2029 (the &#8220;First Lien Notes&#8221;).
+Hertz Corp. used the net proceeds of the offering of the First Lien Notes, together with the net proceeds from the offering of the Exchangeable
+Notes (as defined below), to pay down a portion of its $2.0 billion committed revolving credit facility, improving liquidity. The revolving
+credit facility remained available following the paydown, and total commitments under the revolving credit facility are unchanged as a
+result of the offerings.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes were issued at par pursuant
+to an Indenture, dated as of June 28, 2024 (the &#8220;First Lien Notes Indenture&#8221;), among Hertz Corp., the guarantors named therein
+and Computershare Trust Company, N.A., as trustee and as collateral agent. The First Lien Notes mature on July 15, 2029 and bear interest
+at a rate of 12.625% per year. Interest on the First Lien Notes is payable on January 15 and July 15 of each year, beginning on January
+15, 2025.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">Hertz Corp. may redeem the First Lien Notes,
+in whole or in part, at any time prior to July 15, 2027 at a redemption price equal to 100% of the principal amount of the First
+Lien Notes redeemed, plus accrued and unpaid interest on the First Lien Notes, if any, to, but not including, the redemption date,
+plus an applicable &#8220;make whole&#8221; premium described in the First Lien Notes Indenture. Thereafter, Hertz Corp. may redeem the First Lien
+Notes in whole or in part, at the redemption prices set forth in the First Lien Notes Indenture. In addition, at any time on or
+prior to July 15, 2027, up to 40% of the aggregate principal amount of the First Lien Notes may be redeemed with funds in an
+aggregate amount not exceeding the aggregate proceeds from certain equity offerings at a redemption price of 112.625% of the
+principal amount thereof, plus accrued and unpaid interest, if any, to, but not including, the applicable redemption date&#894;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">provided that at least 50% of the original aggregate
+principal amount of the First Lien Notes (including the principal amount of any additional notes) remains outstanding immediately after
+each such redemption of the First Lien Notes. If certain change of control triggering events occur, holders of the First Lien Notes will
+have the right to require Hertz Corp. to offer to repurchase their First Lien Notes at 101% of their principal amount plus accrued and
+unpaid interest, if any, to, but not including, the repurchase date.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes are fully and unconditionally
+guaranteed, jointly and severally, on a senior unsecured basis by the Company and on a senior first-lien secured basis by Rental Car Intermediate
+Holdings, LLC (&#8220;Intermediate Holdings&#8221;), Hertz Corp.&#8217;s direct parent company, and each of Hertz Corp.&#8217;s existing
+domestic subsidiaries and future restricted subsidiaries that is a borrower or guarantees indebtedness under Hertz Corp.&#8217;s first
+lien credit facilities or certain other indebtedness for borrowed money (the &#8220;Subsidiary Guarantors&#8221;). The guarantees are
+subject to release under specified circumstances, including certain circumstances in which such guarantees may be automatically released
+without the consent of the holders of the First Lien Notes.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes and the related guarantees
+are Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; senior first-lien secured obligations and rank
+equal in right of payment with all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; existing
+and future unsubordinated obligations&#894; effectively senior to all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary
+Guarantors&#8217; indebtedness that is unsecured, including Hertz Corp.&#8217;s existing senior unsecured notes, or that is secured by
+a lien ranking junior to the liens on the collateral securing the First Lien Notes and Intermediate Holdings&#8217; and the Subsidiary
+Guarantors&#8217; related guarantees, including the Exchangeable Notes, in each case, to the extent of the value of the collateral securing
+the First Lien Notes&#894; effectively equal with all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217;
+existing and future indebtedness that is secured by first-priority liens on the collateral (including indebtedness under Hertz Corp.&#8217;s
+first lien credit facilities)&#894; senior in right of payment to any of Hertz Corp&#8217;s, Intermediate Holdings&#8217; and the Subsidiary
+Guarantors&#8217; subordinated indebtedness&#894; and structurally subordinated to all existing and future liabilities (including trade
+payables) of Hertz Corp.&#8217;s subsidiaries that do not guarantee the First Lien Notes. The guarantee of the Company will be its senior
+unsecured obligation and will rank equally in right of payment with all of its existing and future unsubordinated obligations and senior
+in right of payment to any of its subordinated indebtedness. The First Lien Notes and the related guarantees will also be effectively
+subordinated to any existing or future indebtedness that is secured by liens on assets that do not constitute a part of the collateral
+securing the First Lien Notes to the extent of the value of such assets, and to any future secured indebtedness of the Company
+to the extent of the value of the assets securing such indebtedness.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes and Intermediate
+Holdings&#8217; and the Subsidiary Guarantors&#8217; related guarantees will be secured (subject to certain exceptions and permitted
+liens) on a first-lien basis by the same assets (other than certain excluded property) that secure indebtedness under Hertz
+Corp.&#8217;s first lien credit facilities.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes Indenture contains high yield
+covenants limiting the ability of Hertz Corp. and its restricted subsidiaries to: incur or guarantee additional indebtedness&#894; incur
+or guarantee secured indebtedness&#894; pay dividends or distributions on, or redeem or repurchase, capital stock&#894; make certain investments
+or other restricted payments&#894; sell assets&#894; transfer intellectual property to unrestricted subsidiaries&#894; merge or consolidate
+or sell all or substantially all of their assets&#894; and create restrictions on the ability of Hertz Corp.&#8217;s restricted subsidiaries
+to pay dividends or other amounts to Hertz Corp. These covenants are subject to a number of important and significant limitations, qualifications
+and exceptions.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The First Lien Notes Indenture also contains customary
+events of default, all as described in the First Lien Notes Indenture.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The foregoing description is qualified in its
+entirety by reference to the First Lien Notes Indenture and the form of First Lien Note included therein, which are filed herewith as
+Exhibits 4.1 and 4.2, respectively, and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><b>Exchangeable Notes Indenture</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">On June 28, 2024, Hertz Corp. completed an offering
+of $250,000,000 aggregate principal amount of its 8.000% Exchangeable Senior Second-Lien Secured PIK Notes due 2029 (the &#8220;Exchangeable
+Notes&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes were issued at par pursuant
+to an Indenture, dated as of June 28, 2024 (the &#8220;Exchangeable Notes Indenture&#8221;), among Hertz Corp., the guarantors named therein
+and Computershare Trust Company, N.A., as trustee and as collateral agent. The Exchangeable Notes will bear PIK interest at a rate of
+8.000% per year payable semi-annually in arrears on January 15 and July 15 of each year, beginning on January 15, 2025. The Exchangeable
+Notes will mature on July 15, 2029, unless repurchased, redeemed or exchanged in accordance with their terms prior to maturity.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 48.95pt">The exchange rate will initially be
+150.9388 shares of common stock of the Company (&#8220;Common Stock&#8221;) per $1,000 capitalized principal amount of Exchangeable
+Notes (equivalent to an initial exchange price of approximately $6.6252 per share of Common Stock). The initial exchange price of
+the Exchangeable Notes represents a premium of approximately 89% to the $3.51 closing price of the Common Stock on the Nasdaq Global
+Select Market on June 20, 2024. Prior to April 15, 2029, the Exchangeable Notes will be exchangeable only upon satisfaction of
+certain conditions and during certain periods, and thereafter, the Exchangeable Notes will be exchangeable at any time until the
+close of business on the second scheduled trading day immediately preceding the maturity date. The Exchangeable Notes will be
+exchangeable on the terms set forth in the Exchangeable Notes Indenture into cash, shares of Common Stock, or a combination thereof,
+at Hertz Corp.&#8217;s election. The exchange rate is subject to adjustment in some circumstances described in the Exchangeable
+Notes Indenture. In addition, following certain corporate events that occur prior to the maturity date or Hertz Corp.&#8217;s
+delivery of a notice of redemption, Hertz Corp. will increase, in certain circumstances, the exchange rate for a holder who elects
+to exchange its Exchangeable Notes in connection with such a corporate event or elects to exchange its Exchangeable Notes called for
+redemption in connection with such notice of redemption, as the case may be.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 48.95pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">Holders of the Exchangeable Notes will have the
+right to require Hertz Corp. to repurchase all or a portion of their Exchangeable Notes at 100% of their initial principal amount of the
+Exchangeable Notes to be repurchased plus PIK interest on such Exchangeable Notes for each interest payment date occurring on or prior
+to the repurchase date plus accrued and unpaid PIK interest to, but excluding, the date of such repurchase, upon the occurrence of certain
+corporate events constituting a &#8220;fundamental change&#8221; as defined in the Exchangeable Notes Indenture. Hertz Corp. may not redeem
+the Exchangeable Notes prior to July 20, 2027. On or after July 20, 2027 and on or prior to the 31st scheduled trading day immediately
+preceding the maturity date, if the last reported sale price per share of Common Stock exceeds 250% of the exchange price for the Exchangeable
+Notes for certain specified periods, Hertz Corp. may redeem all (but not part) of the Exchangeable Notes at a cash redemption price equal
+to the initial principal amount of the Exchangeable Notes to be redeemed plus PIK interest on such Exchangeable Notes for each interest
+payment date occurring on or prior to the redemption date plus accrued and unpaid PIK interest on such Exchangeable Notes to, but not
+including, the redemption date.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes are fully and unconditionally
+guaranteed, jointly and severally, on a senior unsecured basis by the Company and on a senior second-lien secured basis by Intermediate
+Holdings and the Subsidiary Guarantors. The guarantees are subject to release under specified circumstances, including certain circumstances
+in which such guarantees may be automatically released without the consent of the holders of the Exchangeable Notes.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes and the related guarantees
+are Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; senior second-lien secured obligations and
+rank equal in right of payment with all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; existing
+and future unsubordinated obligations&#894; effectively senior to all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary
+Guarantors&#8217; indebtedness that is unsecured, including Hertz Corp.&#8217;s existing senior unsecured notes, or that is secured by
+a lien ranking junior to the liens on the collateral securing the Exchangeable Notes and Intermediate Holdings&#8217; and the Subsidiary
+Guarantors&#8217; related guarantees, in each case, to the extent of the value of the collateral securing the Exchangeable Notes&#894;
+effectively equal with all of Hertz Corp.&#8217;s, Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; future indebtedness
+that is secured by second-priority liens on the collateral&#894; senior in right of payment to any of Hertz Corp&#8217;s, Intermediate
+Holdings&#8217; and the Subsidiary Guarantors&#8217; subordinated indebtedness&#894; effectively subordinated to all of Hertz Corp.&#8217;s,
+Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; existing and future indebtedness that is secured by liens senior to
+the liens on the collateral securing the Exchangeable Notes and Intermediate Holdings&#8217; and the Subsidiary Guarantors&#8217; related
+guarantees (including indebtedness under Hertz Corp.&#8217;s first lien credit facilities and the First Lien Notes), to the extent of
+the value of the collateral securing such indebtedness; and structurally subordinated to all existing and future liabilities (including
+trade payables) of Hertz Corp.&#8217;s subsidiaries</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 4 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">that do not guarantee the Exchangeable Notes.
+The guarantee of the Company will be its senior unsecured obligation and will rank equally in right of payment with all of its existing
+and future unsubordinated obligations and senior in right of payment to any of its subordinated indebtedness. The Exchangeable Notes and
+the related guarantees will also be effectively subordinated to any existing or future indebtedness that is secured by liens on assets
+that do not constitute a part of the collateral securing the Exchangeable Notes to the extent of the value of such assets, and to any future secured indebtedness of the Company to the extent of the value of the assets securing such indebtedness.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes and Intermediate
+Holdings&#8217; and the Subsidiary Guarantors&#8217; related guarantees will be secured (subject to certain exceptions and permitted
+liens) on a second-lien basis by the same assets (other than certain excluded property) that secure indebtedness under Hertz
+Corp.&#8217;s first lien credit facilities.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes Indenture contains high
+yield covenants limiting the ability of Hertz Corp. and its restricted subsidiaries to: incur or guarantee additional indebtedness&#894;
+incur or guarantee secured indebtedness&#894; pay dividends or distributions on, or redeem or repurchase, capital stock&#894; make certain
+investments or other restricted payments&#894; sell assets&#894; transfer intellectual property to unrestricted subsidiaries&#894; merge
+or consolidate or sell all or substantially all of their assets&#894; and create restrictions on the ability of Hertz Corp.&#8217;s restricted
+subsidiaries to pay dividends or other amounts to Hertz Corp. These covenants are subject to a number of important and significant limitations,
+qualifications and exceptions.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The Exchangeable Notes Indenture also contains
+customary events of default, all as described in the Exchangeable Notes Indenture.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The foregoing description is qualified in its
+entirety by reference to the Exchangeable Notes Indenture and the form of Exchangeable Note included therein, which are filed herewith
+as Exhibits 4.3 and 4.4, respectively, and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 21%"><span style="background-color: white"><b>Item 2.03</b></span></td>
+    <td style="width: 1%">&#160;</td>
+    <td style="width: 78%"><span style="background-color: white"><b>Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The information required by Item 2.03 contained
+in Item 1.01 of this Current Report on Form 8-K is incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 21%"><span style="background-color: white"><b>Item 3.02</b></span></td>
+    <td style="width: 1%">&#160;</td>
+    <td style="width: 78%"><span style="background-color: white"><b>Unregistered Sales of Equity Securities.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">The information set forth under the heading
+&#8220;Exchangeable Notes Indenture&#8221; in Item 1.01 above is incorporated into this Item 3.02 by&#160;reference. The
+Exchangeable Notes were issued to the initial purchasers in reliance on Section 4(a)(2) under the&#160;Securities Act of 1933, as
+amended (the &#8220;Securities Act&#8221;) in transactions not involving any public offering, and the initial purchasers resold the
+Exchangeable Notes in reliance upon&#160;Rule 144A&#160;under the&#160;Securities Act&#160;to persons reasonably believed to be
+&#8220;qualified institutional buyers,&#8221; as defined therein. Any shares of Common Stock that may be issued upon exchange of the
+Exchangeable Notes will be issued in reliance upon Section 3(a)(9) of the&#160;Securities Act&#160;as involving an exchange by the
+Company exclusively with its security holders. Initially, a maximum of 105,813,447 shares of Common Stock may be issued upon
+exchange of the Exchangeable Notes, based on the initial maximum exchange rate of 284.9002 shares of Common Stock per $1,000
+capitalized principal amount of Exchangeable Notes, which is subject to customary anti-dilution adjustment provisions.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td><span style="background-color: white"><b>Item 9.01</b></span></td>
+    <td>&#160;</td>
+    <td><span style="background-color: white"><b>Financial Statements and Exhibits.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">(d) Exhibits.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 5 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td>Exhibit</td>
+    <td>&#160;</td>
+    <td>Description</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex0401.htm">4.1</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex0401.htm">Indenture, dated June 28, 2024, by and among The Hertz Corporation, as Issuer, the guarantors party thereto and Computershare Trust Company, N.A., as trustee and as notes collateral agent, governing the 12.625% First Lien Senior Secured Notes due 2029</a></td></tr>
+  <tr>
+    <td style="vertical-align: top">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex0401.htm#form12.625">4.2</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex0401.htm#form12.625">Form of 12.625% First Lien Senior Secured Notes due 2029 (included in Exhibit 4.1)</a></td></tr>
+  <tr>
+    <td style="vertical-align: top">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex0403.htm">4.3</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex0403.htm">Indenture, dated June 28, 2024, by and among The Hertz Corporation, as Issuer, the guarantors party thereto and Computershare Trust Company, N.A., as trustee and as notes collateral agent, governing the 8.000% Exchangeable Senior Second-Lien Secured PIK Notes due 2029</a></td></tr>
+  <tr>
+    <td style="vertical-align: top">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex0403.htm#form8.000">4.4</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex0403.htm#form8.000">Form of 8.000% Exchangeable Senior Second-Lien Secured PIK Notes due 2029 (included in Exhibit 4.3)</a></td></tr>
+  <tr>
+    <td style="vertical-align: top">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex1001.htm">10.1</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex1001.htm">Amended and Restated Issuer Facility Agreement as amended and restated on June 26, 2024, by and among International Fleet Financing No. 2 B.V., Hertz Europe Limited, Credit Agricole Corporate and Investment Bank, certain committed note purchasers, conduit investors and funding agents named therein, and BNP Paribas Trust Corporation U.K. Limited</a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex1002.htm">10.2</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex1002.htm">Amended and Restated Master Definitions and Constructions Agreement as amended and restated on June 26, 2024, by and among International Fleet Financing No. 2 B.V., Hertz Automobielen Nederland B.V., Stuurgroep Fleet (Netherlands) B.V., Hertz France S.A.S., RAC Finance S.A.S., Hertz De Espana SLU, Hertz Autovermietung GMBH, Hertz Fleet Limited, Eurotitrisation S.A., BNP Paribas, BNP Paribas, Italian Branch, BNP Paribas S.A., Hertz Italiana S.R.L., IFM SPV S.R.L., Hertz Fleet Italiana S.R.L., Credit Agricole Corporate and Investment Bank, Hertz Europe Limited, The Hertz Corporation, BNP Paribas, Luxembourg Branch, TMF SFS Management BV, TMF France Management SARL, TMF France SAS, KPMG Advisory SAS, BNP Paribas Trust Corporation UK Limited, BNP Paribas S.A., Dublin Branch, BNP Paribas S.A., Netherlands Branch, Banca Nazionale Del Lavoro S.P.A., Sanne Trustee Services Limited, certain committed note purchasers, conduit investors and funding agents named therein, Hertz Holdings Netherlands 2 B.V. and Hertz International Limited</a></td></tr>
+  <tr>
+    <td style="vertical-align: top">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top"><a href="dp213388_ex1003.htm">10.3</a></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><a href="dp213388_ex1003.htm">Amended and Restated Performance Guarantee and Indemnity Deed, dated as of June 26, 2024, by and among The Hertz Corporation, Stuurgroep Fleet (Netherlands) B.V., RAC Finance S.A.S., Hertz Fleet Limited, Stuurgroep Fleet (Netherlands) B.V., Sucursal en Espana, and BNP Paribas Trust Corporation UK Limited</a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>104.1</td>
+    <td>&#160;</td>
+    <td>Cover page Interactive Data File (embedded within the Inline XBRL document)</td></tr>
+  </table>
+
+<!-- Field: Page; Sequence: 6 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Pursuant to the requirements of the Securities Exchange Act of 1934,
+each registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top"><b>HERTZ GLOBAL HOLDINGS, INC.</b></td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top"><b>THE HERTZ CORPORATION</b></td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top">(each, a Registrant)</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">By:</td>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom">/s/ Wayne Gilbert West</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">Name:</td>
+    <td style="vertical-align: top">Wayne Gilbert West</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">Title:</td>
+    <td style="vertical-align: top">Chief Executive Officer</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">Date: June 28, 2024</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 7; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kuFumzAUhZ8g73CF+jOihm5Txb8MpWm1dEUJ6vbXwKVxC77o2snSvdHecrYJSye1CAlZvuec79hE0Txa0Y3qkOHn180aSuyHTlqEDbbIqGt0E/ndtwzcd4NPyliW2oblJMzJadBpPsdpWrmNMHpQBpsMxJfL9Poy/QTiKhMCivto5vdz0q1qUFslO5C6gYJpYIVW8uvoUMojaepfQ9QjslGkM0hiMW7/gVQkKXyng/xF/GJgvc6j2Tw8s2jFtB/c1PJoUXslLDvsXZwZ1ec30NR7Y6nPfkj25UxJxZ7rnTToqvWkt5bql6Wsd8sjcq2MrDq8IX7QuN1Jxof2Ftn+XnVUye6WukbpJ3On6/iNemFPWixY1U6SXMXXokAODtt99Yy1LWnRPDsUD3qPfYXs2BKRpolYnGpPiGAJhhMkjDkQgsBzAp5BoSUG0gjGJwG1EGhhxIWJdw6eGOrRygQrad3VTF4Igyf3BhcBHgZ398F0DmYs4KnkvwrvnPCbEykkP8pujyIWyXQOH5T+r5/TwcEL4cJLzxTvxJU7DGVz4oFYWvcjfBAxif8CAar6vA== -->
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>

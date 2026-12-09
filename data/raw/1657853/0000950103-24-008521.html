@@ -1,0 +1,748 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2023" xmlns:ref="http://www.xbrl.org/2006/ref" xmlns:us-gaap="http://fasb.org/us-gaap/2023" xmlns:us-roles="http://fasb.org/us-roles/2023" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2022-03-31" xmlns:country="http://xbrl.sec.gov/country/2023" xmlns:srt="http://fasb.org/srt/2023" xmlns:HTZ="http://hertz.com/20240620">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02C_US%2DGAAP%2D2023 -->
+<!-- Field: Set; Name: xdx; ID: xdx_035_HTZ_hertz.com_20240620 -->
+<!-- Field: Set; Name: xdx; ID: xdx_042_20240620_20240620 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001657853 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000004" name="dei:EntityCentralIndexKey">0001657853</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2024-06-202024-06-20_custom_TheHertzCorporationMember" id="Fact000009" name="dei:EntityCentralIndexKey">0000047129</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="htz-20240620.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2024-06-20">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-20</xbrli:startDate>
+        <xbrli:endDate>2024-06-20</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-202024-06-20_custom_TheHertzCorporationMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="dei:LegalEntityAxis">HTZ:TheHertzCorporationMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-20</xbrli:startDate>
+        <xbrli:endDate>2024-06-20</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-202024-06-20_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-20</xbrli:startDate>
+        <xbrli:endDate>2024-06-20</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2024-06-202024-06-20_us-gaap_WarrantMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001657853</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:WarrantMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2024-06-20</xbrli:startDate>
+        <xbrli:endDate>2024-06-20</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0"></p>
+
+<p style="margin: 0"></p>
+
+
+
+
+
+
+
+<p style="margin: 0">&#160;&#160;</p>
+
+<p style="margin: 0"></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; display: none; border-collapse: collapse; width: 100%">
+<tr style="vertical-align: top; text-align: left">
+  <td style="width: 50%">CIK</td>
+  <td style="text-align: right; width: 50%"><span id="xdx_90B_edei--EntityCentralIndexKey_dxH_c20240620__20240620__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zng37os2bpyl">0000047129</span></td></tr>
+</table>
+
+<p style="margin: 0"></p>
+
+
+<p style="border-bottom: Black 3pt solid; margin: 0">&#160;</p>
+
+<p style="border-bottom: Black 1pt solid; margin: 0pt; padding-top: 0pt; padding-bottom: 2pt"></p>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM <span id="xdx_900_edei--DocumentType_c20240620__20240620_zYGPFj4wud3a"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of the Securities
+Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<b><span id="xdx_90E_edei--DocumentPeriodEndDate_c20240620__20240620_zteP5iTX7OPj"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">June 20, 2024</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_904_edei--EntityRegistrantName_c20240620__20240620_zoouEwx0HJng"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000012" name="dei:EntityRegistrantName">HERTZ GLOBAL HOLDINGS, INC.</ix:nonNumeric></span></b></p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90A_edei--EntityRegistrantName_c20240620__20240620__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zmB4X1JVajD"><ix:nonNumeric contextRef="From2024-06-202024-06-20_custom_TheHertzCorporationMember" id="Fact000013" name="dei:EntityRegistrantName">THE HERTZ CORPORATION</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: top; text-align: center; width: 32%"><b><span id="xdx_907_edei--EntityIncorporationStateCountryCode_c20240620__20240620_zRCn4Watf2Pc"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt-sec:stateprovnameen" id="Fact000014" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: bottom; text-align: center; width: 2%">&#160;</td>
+    <td style="vertical-align: top; text-align: center; width: 32%"><b><span id="xdx_900_edei--EntityFileNumber_c20240620__20240620_zJ5Ui99ogZv1"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000015" name="dei:EntityFileNumber">001-37665</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: bottom; text-align: center; width: 2%">&#160;</td>
+    <td style="vertical-align: top; text-align: center; width: 32%"><b><span id="xdx_909_edei--EntityTaxIdentificationNumber_c20240620__20240620_zcmRv7B4CnR9"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000016" name="dei:EntityTaxIdentificationNumber">61-1770902</ix:nonNumeric></span></b></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_906_edei--EntityIncorporationStateCountryCode_c20240620__20240620__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zf5GCMI1qaqb"><ix:nonNumeric contextRef="From2024-06-202024-06-20_custom_TheHertzCorporationMember" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: bottom; text-align: center">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_90D_edei--EntityFileNumber_c20240620__20240620__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zwrlxOYVWw7a"><ix:nonNumeric contextRef="From2024-06-202024-06-20_custom_TheHertzCorporationMember" id="Fact000018" name="dei:EntityFileNumber">001-07541</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: bottom; text-align: center">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><b><span id="xdx_90C_edei--EntityTaxIdentificationNumber_c20240620__20240620__dei--LegalEntityAxis__custom--TheHertzCorporationMember_zrDYzcjFLpRh"><ix:nonNumeric contextRef="From2024-06-202024-06-20_custom_TheHertzCorporationMember" id="Fact000019" name="dei:EntityTaxIdentificationNumber">13-1938568</ix:nonNumeric></span></b></td></tr>
+  <tr>
+    <td style="vertical-align: top">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(State or other jurisdiction of&#160;</p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">incorporation)&#160;</p></td>
+    <td style="vertical-align: bottom; text-align: center">&#160;</td>
+    <td style="vertical-align: top; text-align: center">(Commission File Number)</td>
+    <td style="vertical-align: bottom; text-align: center">&#160;</td>
+    <td style="vertical-align: top; text-align: center">(I.R.S. Employer Identification No.)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90F_edei--EntityAddressAddressLine1_c20240620__20240620_z31t5oPyCqah"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000020" name="dei:EntityAddressAddressLine1">8501 Williams Road</ix:nonNumeric></span>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_902_edei--EntityAddressCityOrTown_c20240620__20240620_zc8BEk0M0Zh4"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000021" name="dei:EntityAddressCityOrTown">Estero</ix:nonNumeric></span>, <span id="xdx_907_edei--EntityAddressStateOrProvince_c20240620__20240620_zvnwLreWdI9"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt-sec:stateprovnameen" id="Fact000022" name="dei:EntityAddressStateOrProvince">Florida</ix:nonNumeric></span> <span id="xdx_906_edei--EntityAddressPostalZipCode_c20240620__20240620_zJR659euSchj"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000023" name="dei:EntityAddressPostalZipCode">33928</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90A_edei--CityAreaCode_c20240620__20240620_zxMKGqOJafc7"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000024" name="dei:CityAreaCode">239</ix:nonNumeric></span> <span id="xdx_907_edei--LocalPhoneNumber_c20240620__20240620_zW2zguKaJoGl"><ix:nonNumeric contextRef="AsOf2024-06-20" id="Fact000025" name="dei:LocalPhoneNumber">301-7000</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Address, including Zip Code, and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">telephone number, including area code,</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">of registrant's principal executive offices)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Former name, former address and</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">former fiscal year, if changed since last report.)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Check the appropriate box below if the Form 8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in"><span id="xdx_90E_edei--WrittenCommunications_c20240620__20240620_zJyBKnKiUC7k"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:booleanfalse" id="Fact000026" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></td><td style="text-align: justify">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in"><span id="xdx_90E_edei--SolicitingMaterial_c20240620__20240620_zRMMLkQtXJfk"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:booleanfalse" id="Fact000027" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></td><td style="text-align: justify">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in"><span id="xdx_909_edei--PreCommencementTenderOffer_c20240620__20240620_zMCzxDX3WcGl"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:booleanfalse" id="Fact000028" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></td><td style="text-align: justify">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_904_edei--PreCommencementIssuerTenderOffer_c20240620__20240620_zbz6bLYH7Ww8"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:booleanfalse" id="Fact000029" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></td><td>Pre-commencement communications pursuant to Rule 13e-4(c) under
+the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Securities registered pursuant to Section 12(b)
+of the Act:</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="width: 20%">&#160;</td>
+    <td style="width: 2%">&#160;</td>
+    <td style="border-bottom: black 1pt solid; text-align: center; width: 42%"><b>Title of Each Class</b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="border-bottom: black 1pt solid; width: 10%">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Trading&#160;</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Symbol(s)</b></p></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="border-bottom: black 1pt solid; width: 22%">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Name of Each Exchange on</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>which Registered</b></p></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>Hertz Global Holdings, Inc.</td>
+    <td>&#160;</td>
+    <td><span id="xdx_90B_edei--Security12bTitle_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zPKOsO6Fj8we"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_CommonStockMember" id="Fact000030" name="dei:Security12bTitle">Common Stock Par value $0.01 per share</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td><span id="xdx_900_edei--TradingSymbol_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zSp57zlmRJC1"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_CommonStockMember" id="Fact000031" name="dei:TradingSymbol">HTZ</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td><span id="xdx_903_edei--SecurityExchangeName_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zaxJbJ5gJNuf"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" id="Fact000032" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: top">Hertz Global Holdings, Inc.</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: bottom"><span id="xdx_909_edei--Security12bTitle_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zyVTMI9bVp3d"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_WarrantMember" id="Fact000033" name="dei:Security12bTitle">Warrants to purchase Common Stock Each exercisable for one share of Hertz Global Holdings, Inc.</ix:nonNumeric></span> common stock at an exercise price of $13.80 per share, subject to adjustment</td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top"><span id="xdx_90B_edei--TradingSymbol_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zCqHmcdvKAyk"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_WarrantMember" id="Fact000034" name="dei:TradingSymbol">HTZWW</ix:nonNumeric></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top"><span id="xdx_909_edei--SecurityExchangeName_c20240620__20240620__us-gaap--StatementClassOfStockAxis__us-gaap--WarrantMember_zflzt8C3jAkg"><ix:nonNumeric contextRef="From2024-06-202024-06-20_us-gaap_WarrantMember" format="ixt-sec:exchnameen" id="Fact000035" name="dei:SecurityExchangeName">The Nasdaq Stock Market LLC</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>The Hertz Corporation</td>
+    <td>&#160;</td>
+    <td>None</td>
+    <td>&#160;</td>
+    <td>None</td>
+    <td>&#160;</td>
+    <td>None</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange
+Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Emerging growth company <span id="xdx_902_edei--EntityEmergingGrowthCompany_c20240620__20240620_zRol8Km5Chsi"><ix:nonNumeric contextRef="AsOf2024-06-20" format="ixt:booleanfalse" id="Fact000036" name="dei:EntityEmergingGrowthCompany">&#9744;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section 13(a) of the Exchange Act. &#9744;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+
+<p style="margin: 0"></p>
+<p style="border-bottom: Black 1pt solid; margin: 0">&#160;</p>
+
+<p style="border-bottom: Black 3pt solid; margin: 0pt; padding-top: 0pt; padding-bottom: 2pt"></p>
+
+<p style="margin: 0">&#160;</p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 6%"><span style="background-color: white"><b>Item 7.01</b></span></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="width: 92%"><span style="background-color: white"><b>Regulation FD Disclosure.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><span style="background-color: white">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><span style="background-color: white">On June
+20, 2024, Hertz Global Holdings, Inc. (the &#8220;Company,&#8221; &#8220;Hertz Holdings,&#8221; &#8220;we,&#8221; &#8220;us&#8221; or
+&#8220;our&#8221;) announced that its wholly-owned indirect subsidiary, The Hertz Corporation (&#8220;Hertz Corp.&#8221;), intends to
+offer, subject to market and other conditions, $500 million in aggregate principal amount of First Lien Senior Secured Notes due 2029
+(the &#8220;First Lien Notes&#8221;) and $250 million in aggregate principal amount of Exchangeable Senior Second-Lien Secured PIK Notes
+due 2029 (the &#8220;Exchangeable Notes&#8221; and, together with the First Lien Notes, the &#8220;Notes&#8221;), in private offerings
+exempt from the registration requirements of the Securities Act of 1933, as amended (the &#8220;Securities Act&#8221;). A copy of the
+press release issued by the Company on June 20, 2024 announcing the offerings of the Notes is furnished as Exhibit 99.1 hereto and incorporated
+by reference herein.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><span style="background-color: white">In connection
+with the offerings of the Notes described above, the Company anticipates disclosing the following information to prospective investors.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><b>Profitability Initiatives</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">We are focused on driving
+profitability initiatives centered around refreshing our fleet and reducing our depreciation per unit per month (&#8220;DPU&#8221;) to
+normalized levels, along with improving our cost structure to achieve parity with our competition and enhancing our revenue performance.
+We expect these initiatives to result in DPU in the low $300s, Direct Operating Expense per transaction day (&#8220;DOE&#8221;) in the
+low $30s and an increase in Revenue Per Day (&#8220;RPD&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Completing our fleet refresh
+and rotation is one of the Company&#8217;s highest priorities, and, when possible, we may elect to accelerate our fleet refresh activities.
+As we speed up this process, we expect more non-cash depreciation will shift into closer fiscal periods and could create additional variance
+in our depreciation for individual fiscal periods. However, any acceleration alone is not expected to change the total amount of accelerated
+depreciation we expect to take during the entire fleet refresh. We view shifting depreciation into closer fiscal periods due to accelerating
+our fleet refresh to be a desired effect.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Our ongoing fleet rotation
+is expected to result in a significant reduction in the higher capital cost vehicles that comprise a substantial portion of our fleet.
+Lower capital cost vehicles are now available through a combination of a greater economic mix of models, trims, and option packages, as
+well as a higher level of volume discounts which were previously unavailable because of COVID-constrained original equipment manufacturing
+(&#8220;OEM&#8221;) production and supply chains. The rotation out of higher capital cost vehicles into lower capital cost vehicles that
+are now available to us in combination with the previously announced disposal of approximately 30,000 electric vehicles (of which 19,000
+have already been sold as of May 31, 2024) is expected to significantly reduce our DPU. By early 2026, we are targeting average fleet
+DPU levels to reach the low $300s per month. The purchase price negotiated in recent transactions with OEMs reflects our targeted DPU.
+DPU represents the amount of average depreciation expense and lease charges per vehicle per month, exclusive of the impacts of foreign
+currency exchange rates so as not to affect the comparability of underlying trends.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">As of May 31, 2024, we estimate
+that the fair market value of the fleet assets in our global asset-backed securitization (&#8220;ABS&#8221;) programs was approximately
+$15.2 billion, and we had ABS indebtedness of approximately $12.3 billion, implying unrealized equity in our fleet of approximately $2.9
+billion (including approximately $2.0 billion in the U.S. ABS program). The lease payments made into our U.S. ABS program are currently
+based upon a minimum contractual depreciation rate of 1.67% of capitalized vehicle cost per month. Over time we expect that the typical
+historical depreciation rate realized in the market will approximate 1.25% of capitalized vehicle cost per month (consistent with Blackbook
+vehicle retention data for two-year-old vehicles during the period of 2007-2019). To the extent that we realize this historical depreciation
+rate, the cash lease payments made into our U.S. ABS program are expected to exceed the market value change by approximately 42 basis
+points per month. The resulting incremental fair market value cushion per unit will approximate the monthly excess cushion multiplied
+by the average age of the vehicles in our fleet.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Pursuant to our fleet rotation
+strategy, we have been accelerating fleet dispositions, which reduces our expected vehicle holding periods and therefore accelerates the
+recognition of depreciation expenses under generally accepted accounting principles (&#8220;GAAP&#8221;). In the second quarter, these
+faster disposition plans led to the incurrence of material non-cash depreciation expense that would otherwise have been incurred in future
+periods. While the second quarter of 2024 has not concluded, we expect that the impact of this action will result in increased DPU, which,
+based on preliminary unaudited information, is expected to fall into the estimated range of $575 to $600 for the second quarter (compared
+to $592 for the first quarter of 2024), which we expect to result in $990 million to $1,035 million in depreciation of revenue-earning
+vehicles and lease charges, net (compared to $969 million for the first quarter of 2024). As a result, taken together with our expected
+RPD described below and our expected DOE, we expect Adjusted Corporate EBITDA to fall into the range of $(435) million to $(495) million
+for the second quarter. While this acceleration of depreciation under GAAP will have a negative effect on our net income and Adjusted
+Corporate EBITDA in the second quarter, we do not expect that it will have a material cash impact to our business because the substantial
+majority of used vehicle fair market value declines have already been recognized in our ABS programs.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Relative to historical norms,
+we expect DPU to be elevated and more variable as we progress through our fleet refresh. We expect that our current liquidity is adequate
+to complete the full fleet refresh plan as currently contemplated without any incremental ABS equity contributions. The underlying equity
+required by our ABS programs is largely determined by the number of vehicles in our fleet and the average book value per vehicle, which
+is in part a function of average vehicle age. During the remainder of 2024, we intend to manage our fleet to levels below the same periods
+in 2023, and afterwards, we intend to manage our fleet to levels lower than expected demand. We believe that this prudent fleet management,
+coupled with the decreasing vehicle costs discussed herein, will enhance our liquidity.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">We are pursuing $500 million
+in annual cost initiatives designed to reduce our DOE per transaction day to our target of low $30s, and lower our selling, general and
+administrative expenses (&#8220;SG&amp;A&#8221;). One of the direct benefits of our fleet rotation will be an expected reduction in maintenance
+and collision expenses. In addition to higher DPU, the elevated capital costs and the higher concentration of used high mileage vehicles
+in our fleet has resulted in increased vehicle operating costs. Once our newer and lower cost fleet is in place, we believe the consequential
+reduction in these operating expenses will approximate $150 million annually. In addition, we are progressing on our previously announced
+$350 million of cost savings initiatives comprised of improvements in procurement and contract negotiations, reductions in cost of sales,
+footprint optimization, and improvements in workforce management and productivity. Improvements in procurement and contract negotiations
+include centralized management of major spending categories and renegotiation of contracts to reduce third-party spending. Further, we
+anticipate that a shift to a more favorable booking channel mix will help us reduce our cost of sales. We expect to further optimize our
+physical footprint by continuing to close redundant or unprofitable locations. Workforce management initiatives include the implementation
+of productivity and throughput standards and the implementation of workforce management planning to control overtime and increase the
+efficiency of our workforce. Finally, our SG&amp;A reduction initiatives include removing redundancy in corporate overhead by reducing
+headcount and outsourced services, and utilizing new tools to enable more efficient marketing spending.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">We are also implementing
+initiatives to optimize our revenue and have already begun to recognize results: we increased our global RPD by approximately 12% in March
+2024 compared to RPD in January 2024. In recent months within our Americas segment, the gap between our RPD compared to the comparable
+periods in 2023 has begun to narrow. Based on a seasonal pattern like we saw pre-COVID, we expect global RPD in the three months ended
+June 30, 2024 to be approximately 3-5% lower compared to the comparable period in 2023, and is expected to be flat to 1% positive in the
+third and fourth quarters of 2024 compared to the comparable periods in 2023, with potential further improvement upon the execution of
+our revenue initiatives. RPD represents revenue generated per transaction day, excluding the impact of foreign currency exchange rates
+so as not to affect the comparability of underlying trends.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Our revenue initiatives include:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"/><td style="width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">improving revenue quality through tightening our fleet and in the process exiting certain lower-yielding
+contracted rate business, growing our direct channel, enhancing our digital experience and reducing our Dollar brand discount compared
+to Dollar&#8217;s peers;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"/><td style="width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">improving customer collections by, for example, adopting digital case management to improve collection
+of incidental damage and collision charges and exploring third-party solutions to managing chargebacks and credit card disputes;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"/><td style="width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">upgrading our value-added services and systems by, for example, operationalizing dynamic pricing tools,
+offering additional products, bundling products and further updating our systems; and</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"/><td style="width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">adding new revenue management tools, process management, and enhancing our workforce with new talent.</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">We expect that the foregoing
+initiatives, which we have started taking actions to implement, will lead to DPU reductions, cost savings, and revenue generation in future
+periods. However, we cannot guarantee whether and when we will be successful in implementing these initiatives or whether these initiatives,
+if implemented, will achieve the cost savings and the revenue enhancements that we seek. Implementing these initiatives may take us longer
+than we anticipate or may involve higher costs than we anticipate, which could reduce or delay the benefits that we are targeting to achieve.
+In addition, our ability to realize any equity build-up in our fleet depends on whether we are able to sell our vehicles at prices that
+reflect effective economic depreciation at a depreciation rate that is lower than the contractual minimum depreciation rate under our
+ABS of 1.67%. If, on the other hand, we are unable to sell our fleet at such prices, under certain circumstances cash infusions may be
+required under our ABS program, which could materially adversely affect our financial condition and liquidity. In addition, macroeconomic,
+industry, seasonal or other factors could cause us not to achieve these cost savings and revenue enhancements, including the factors described
+in &#8220;Cautionary Note Regarding Forward-Looking Statements&#8221; and in Item 1A, &#8220;Risk Factors,&#8221; in our Annual Report
+on Form 10-K for the fiscal year ended December 31, 2023 or other factors that we do not currently anticipate. Our failure to achieve
+even a portion of our anticipated annual DPU reductions, cost savings and revenue enhancements could have a material adverse effect on
+our results of operations in future periods, our ability to execute our business strategy and our prospects.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Despite these initiatives,
+we expect elevated vehicle depreciation to continue throughout 2024, further burdened by an elevated cost structure that does not yet
+include the benefit of our various contemplated cost initiatives. Forward estimates of vehicle residual values at the expected time of
+disposal have recently declined, subjecting us to greater risk of losses on vehicle sales and increased depreciation, and, as a result,
+additional payments may be necessary to meet the collateralization requirements in our ABS programs. While as discussed above we do not
+currently anticipate a need for ABS equity contributions in order to meet the collateralization requirements under our ABS programs, we
+may be required to reduce the outstanding principal amount of debt or provide more collateral (in the form of cash, vehicles and/or certain
+other contractual rights). Continued reductions in residual values for non-program vehicles in our fleet, or the failure of residual values
+to improve, could cause us to hold vehicles longer, sustain a substantial loss on the sale for such vehicles or require us to depreciate
+those vehicles at a more accelerated rate than currently anticipated while we own them. If we sustain substantial losses on sale of vehicles,
+depreciation is accelerated, or our access to or the terms of our ABS Program are adversely affected, it could have a material adverse
+effect on our results of operations, financial condition, liquidity and cash flows. We may not achieve the right size and mix of our fleet,
+including that we may not achieve the 11,000 remaining planned EVs disposals in the time and manner we expect. Our failure to do so could
+have a material adverse effect on our results of operations, financial condition, liquidity and cash flows.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">The preliminary financial
+information presented above is unaudited, subject to completion and based on information available to management as of the date of the
+offering memorandum. The preliminary financial information above is based on management&#8217;s internal reporting and is subject to change
+during the period remaining in the quarter as well as subject to adjustment for quarter-end closing procedures (which have not been completed)
+and should not be viewed as a substitute for full quarterly financial statements prepared in accordance with GAAP. We have prepared the
+preliminary financial information included above, and our independent registered public accounting firm has not performed any audit, review
+or set of procedures with respect to such financial information. An audit, review or set of procedures of such financial information could
+result in changes to these preliminary results. Actual results of operations may be materially different from the results of operations
+provided herein, and you should not place undue reliance on these preliminary results of operations. We undertake no obligation to update
+this information. The preliminary financial information presented above is not necessarily indicative of results of operations for any
+future period.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 4 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">Adjusted Corporate EBITDA
+is not a recognized measurement under GAAP. When evaluating the Company's operating performance or liquidity, investors should not consider
+this non-GAAP measure in isolation of, superior to, or as a substitute for measures of the Company&#8217;s financial performance as determined
+in accordance with GAAP. Adjusted Corporate EBITDA is a non-GAAP measure and represents income or loss attributable to the Company as
+adjusted to eliminate the impact of GAAP income taxes; non-vehicle depreciation and amortization; non-vehicle debt interest, net; vehicle
+debt-related charges; restructuring and restructuring related charges; change in fair value of Public Warrants; unrealized (gains) losses
+on financial instruments; gain on sale of non-vehicle capital assets; certain non-cash stock-based compensation; and certain other miscellaneous
+items. We have not reconciled Adjusted Corporate EBITDA for the quarter-ended June 30, 2024 to GAAP net-loss as a result of uncertainty
+regarding, and the potential variability of, reconciling items such the change in fair value of Public Warrants, as this adjustment is
+directly impacted by unpredictable fluctuations in our stock price and the volume of warrants exercised during the period. Accordingly,
+a reconciliation is not available without unreasonable effort, although it is important to note that these factors could be material to
+our results calculated in accordance with GAAP.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in"><b>Revolver <span style="background-color: white">Activity</span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">As of May 31, 2024, we had
+approximately $1,100 million outstanding under our First Lien Revolving Credit Facility, which does not include approximately $564 million
+of outstanding letters of credit. The amounts outstanding under the First Lien Revolving Credit Facility as of May 31, 2024 do not give
+effect to expected additional borrowings net of expected paydowns from cash of $121 million as of June 30, 2024, which will be incurred
+primarily to fund investments in our fleet, or the use of proceeds from offering of the Notes.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in"><b>Securities Class Action
+Complaint</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">On May 31, 2024, a complaint
+was filed in the United States District Court for the Middle District of Florida, captioned Edward M. Doller v. Hertz Global Holdings,
+Inc. et al. (No. 2:24-CV-00513). The case asserts claims against Hertz Holdings, Stephen M. Scherr, and Alexandra Brooks, alleging violations
+of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder, concerning statements regarding
+the financial impact of vehicle depreciation and demand for electric vehicles. Plaintiffs assert claims on behalf of a putative class
+consisting of all persons and entities that purchased or otherwise acquired Hertz Holdings securities between April 27, 2023 and April
+24, 2024. The complaint seeks unspecified damages, together with interest, attorneys&#8217; fees, and other costs.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in"><b>Warrant Holder Litigation</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in">The holders of approximately
+11% of the outstanding warrants issued by Hertz Holdings under the Warrant Agreement dated as of June 30, 2021 (the &#8220;Warrant Agreement&#8221;)
+filed a lawsuit in the Court of Chancery of the State of Delaware on June 14, 2024 captioned Discovery Global Opportunity Master Fund,
+Ltd. v. Hertz Global Holdings, Inc., Case No. 2024-0655 (the &#8220;Action&#8221;). The complaint in the Action alleges generally that
+a &#8220;Change of Control Event&#8221; (as defined in the Warrant Agreement) has occurred by virtue of Hertz Holdings&#8217; repurchase
+of shares between November 2021 and December 31, 2023 and Hertz Holdings&#8217; incurrence of indebtedness. The complaint further asserts
+that, as a result of the alleged Change of Control Event, the plaintiffs are entitled to a &#8220;Change of Control Payment Amount&#8221;
+(as defined in the Warrant Agreement) per warrant of $20.47, or approximately $187.5 million in the aggregate, for their 11% position.
+The complaint asserts three claims for breach of contract and seeks a declaration that a Change of Control Event has occurred and that
+Hertz Holdings breached the Warrant Agreement by failing to redeem the warrants, monetary damages of at least $187.5 million plus pre-
+and post-judgment interest, and an order of specific performance requiring Hertz Holdings to comply with its contractual obligations under
+the Warrant Agreement. Hertz Holdings strongly disagrees that a Change of Control Event has occurred, and intends to vigorously defend
+against the claims in the Action.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+
+
+
+<!-- Field: Page; Sequence: 5 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><span style="background-color: white">This current
+report </span>on Form 8-K <span style="background-color: white">is neither an offer to purchase nor a solicitation of an offer to sell
+any securities.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"><span style="background-color: white">In accordance
+with General Instruction B.2 of Form 8-K, the information included in this Item 7.01 and Exhibit 99.1 shall not be deemed &#8220;filed&#8221;
+for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise be subject
+to the liabilities of Section 18 of the Exchange Act. The information in this Item 7.01 and Exhibit 99.1 hereto shall not be incorporated
+by reference into any filing or other document filed by the Company with the U.S. Securities and Exchange Commission (&#8220;SEC&#8221;)
+pursuant to the Securities Act, the rules and regulations of the SEC thereunder, the Exchange Act, or the rules and regulations of the
+SEC thereunder, except as shall be expressly set forth by specific reference in such filing or document.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Cautionary Note Regarding Forward-Looking Statements</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">This current report on Form 8-K contains &#8220;forward-looking
+statements&#8221; within the meaning of the federal securities laws. Words such as &#8220;expect,&#8221; &#8220;will&#8221; and &#8220;intend&#8221;
+and similar expressions identify forward-looking statements, which include but are not limited to statements related to the offering of
+the Notes described herein, our expectations with respect to the quarter ended June 30, 2024, our ability to achieve the cost savings
+and revenue enhancements from our profitability initiatives and other operational programs, our positioning, strategy, vision, forward
+looking investments, conditions in the travel industry, our contingent liabilities and our financial and operational condition. We caution
+you that these statements are not guarantees of future performance and are subject to numerous evolving risks and uncertainties that we
+may not be able to accurately predict or assess, including risks and uncertainties related to completion of the offerings on the anticipated
+terms or at all, market conditions (including market interest rates) and the satisfaction of customary closing conditions related to the
+offerings, unanticipated uses of capital and those in our risk factors that we identify in the offering memorandums for these offerings
+and our most recent annual report on Form 10-K for the year ended December 31, 2023, as filed with the SEC on February 12, 2024, and any
+updates thereto in the Company&#8217;s quarterly reports on Form 10-Q and current reports on Form 8-K. We caution you not to place undue
+reliance on our forward-looking statements, which speak only as of their date, and we undertake no obligation to update this information.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.25in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 6%"><span style="background-color: white"><b>Item 9.01</b></span></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="width: 92%"><span style="background-color: white"><b>Financial Statements and Exhibits.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">(d) Exhibits.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="width: 6%">Exhibit</td>
+    <td style="width: 2%">&#160;</td>
+    <td style="width: 92%">Description</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-size: 12pt">&#160;</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>99.1</td>
+    <td>&#160;</td>
+    <td><a href="dp213066_ex9901.htm">Press Release of Hertz Global Holdings, Inc. dated June 20, 2024 relating to the Offerings of the Notes</a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-size: 12pt">&#160;</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>104.1</td>
+    <td>&#160;</td>
+    <td>Cover page Interactive Data File (embedded within the Inline XBRL document)</td></tr>
+  </table>
+
+<!-- Field: Page; Sequence: 6 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Pursuant to the requirements of the Securities Exchange Act of 1934,
+each registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top"><b>HERTZ GLOBAL HOLDINGS, INC.</b></td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top"><b>THE HERTZ CORPORATION</b></td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td colspan="2" style="vertical-align: top">(each, a Registrant)</td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="width: 50%">&#160;</td>
+    <td style="width: 5%">&#160;</td>
+    <td style="width: 45%">&#160;</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">By:</td>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom">/s/ Wayne Gilbert West</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">Name:</td>
+    <td style="vertical-align: top">Wayne Gilbert West</td></tr>
+  <tr>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">Title:</td>
+    <td style="vertical-align: top">Chief Executive Officer</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">Date: June 20, 2024</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 7; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 6pt; margin-bottom: 6pt"><p style="font: 10pt Arial, Helvetica, Sans-Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kuFumzAUhZ8g73CF+jNKga3Txr8MpWm1dEUJ6vbXmEvjFnzRtcnSvdHecrYJSye1CAmQfc75zjVRNI/WdK1aZPj5dbuBEru+FRZhiw0yaoluR377LQP33OKjMpaFtuFzEubkNOg0V4s0rdxC2HpQBusM4k+XyZfL9KN7ya5iKO6imV/PSTeqRm2VaEHoGgqmnhVawS+jQymOpKl7CVEPyEaRziBZxOPyH0jjJIXvdBC/iJ8NbDZ5NJuHaxatmYbe7VodLWqvhFWLnYszo/p8Bxo5GEtd9kOwL2dKKgaWe2HQVetI7yzJ55WQ+9URWSojqhavie817vaC8b65Qba/1y1Vor2htlb60dxquXilXtqTFgtW0kmSD4vPcYEcHHZD9YTSlrSsnxyKB73DrkJ2bEmcpkm8PNWeEMES9CdIGHMgBIHnBDyDQkMMpBGMTwJqINDCiAsT7xw8McjRygQrYd3RTF4IvSf3BhcBHnp39sF0DmYs4KnEvwpvTPjVRArBD6IdMF7EyTSHd0r/18/p4OCFcOGlZ4o34so9hrI5cU8srPsR3omYxH8BFsf6xA== -->
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>

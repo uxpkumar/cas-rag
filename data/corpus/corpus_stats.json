@@ -1,0 +1,21 @@
+{
+  "filings": 7228,
+  "companies": 200,
+  "forms": {
+    "8-K": 6816,
+    "8-K/A": 412
+  },
+  "chains": 6861,
+  "chains_with_revisions": 332,
+  "max_versions_in_chain": 7,
+  "propositions_total": 344587,
+  "unique_propositions": 104372,
+  "share_occurrences_in_10plus_filings": 0.6058,
+  "share_unique_in_single_filing": 0.8347,
+  "amendment_reuse_of_parent_mean": 0.6678,
+  "amendment_reuse_of_parent_median": 0.7174,
+  "mean_props_per_filing": 47.7,
+  "median_props_per_filing": 39.0,
+  "first_acceptance": "2023-01-03T11:03:08",
+  "last_acceptance": "2025-06-30T21:29:10"
+}

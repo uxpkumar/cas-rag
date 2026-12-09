@@ -1,0 +1,15 @@
+{
+  "window": [
+    "2023-01-01",
+    "2025-06-30"
+  ],
+  "amending_companies_2024": 1186,
+  "sampled_companies": 200,
+  "filings": 7228,
+  "forms": {
+    "8-K": 6816,
+    "8-K/A": 412
+  },
+  "seed": 42,
+  "downloaded_at": "2026-11-09 21:00:06"
+}

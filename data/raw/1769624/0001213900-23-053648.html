@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2023" xmlns:ref="http://www.xbrl.org/2006/ref" xmlns:us-gaap="http://fasb.org/us-gaap/2023" xmlns:us-roles="http://fasb.org/us-roles/2023" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2020-01-21" xmlns:country="http://xbrl.sec.gov/country/2023" xmlns:srt="http://fasb.org/srt/2023" xmlns:AGBA="http://agba.com/20230629">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html" />
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02C_US%2DGAAP%2D2023 -->
+<!-- Field: Set; Name: xdx; ID: xdx_031_AGBA_agba.com_20230629 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04D_20230629_20230629 -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001769624 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityCentralIndexKey">0001769624</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2023-06-29to2023-06-29" id="xdx2ixbrl0014" name="dei:EntityTaxIdentificationNumber">00-0000000</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2023-06-29to2023-06-29" id="xdx2ixbrl0019" name="dei:EntityAddressPostalZipCode">00000</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="agba-20230629.xsd" xlink:type="simple" />
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="From2023-06-29to2023-06-29">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-06-29</xbrli:startDate>
+        <xbrli:endDate>2023-06-29</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2023-06-292023-06-29_custom_OrdinaryShares0.001ParValueMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">AGBA:OrdinaryShares0.001ParValueMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-06-29</xbrli:startDate>
+        <xbrli:endDate>2023-06-29</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2023-06-292023-06-29_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001769624</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">AGBA:WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-06-29</xbrli:startDate>
+        <xbrli:endDate>2023-06-29</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, DC 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM&#160;<span id="xdx_906_edei--DocumentType_c20230629__20230629_zwR4JtsR5wzh"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>of the Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Date of Report (Date of earliest event reported):&#160;<span id="xdx_903_edei--DocumentPeriodEndDate_c20230629__20230629_zqmDIDJza0wg"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:datemonthdayyearen" name="dei:DocumentPeriodEndDate">June
+29, 2023</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_906_edei--EntityRegistrantName_c20230629__20230629_zlLnKSwQsh84"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityRegistrantName">AGBA GROUP HOLDING LIMITED</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Exact Name of Registrant as Specified in its
+Charter)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: top; width: 32%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_906_edei--EntityIncorporationStateCountryCode_c20230629__20230629_zcP73lRcjM2a"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt-sec:edgarprovcountryen" name="dei:EntityIncorporationStateCountryCode">British Virgin Islands</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: top; width: 32%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90A_edei--EntityFileNumber_c20230629__20230629_zm5KElANzN95"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityFileNumber">001-38909</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: top; width: 37%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90A_edei--EntityTaxIdentificationNumber_dxL_c20230629__20230629_zymI22Vfpjri" title="::XDX::00-0000000"><span style="-sec-ix-hidden: xdx2ixbrl0014">N/A</span></span></b></span></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b>(State or other jurisdiction<br />
+of incorporation)&#160;</b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Commission&#160;File Number)</b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b>(I.R.S. Employer<br />
+Identification No.)</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: top; width: 49%">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_901_edei--EntityAddressAddressLine1_c20230629__20230629_z7bqqHZZVD3a"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityAddressAddressLine1">AGBA Tower</ix:nonNumeric></span></b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90D_edei--EntityAddressAddressLine2_c20230629__20230629_zvzSBj2Eabph"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityAddressAddressLine2">68 Johnston Road</ix:nonNumeric></span></b></p>
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_905_edei--EntityAddressCityOrTown_c20230629__20230629_zYyR3tMCnLxd"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:EntityAddressCityOrTown">Wanchai</ix:nonNumeric></span>,
+    <span id="xdx_905_edei--EntityAddressCountry_c20230629__20230629_z77fYiQWrVN"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt-sec:countrynameen" name="dei:EntityAddressCountry">Hong Kong</ix:nonNumeric></span> SAR</b></p></td>
+    <td style="vertical-align: bottom; width: 2%; padding-bottom: 1.5pt">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; vertical-align: bottom; width: 49%; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90C_edei--EntityAddressPostalZipCode_dxL_c20230629__20230629_zvmkpROS2Zv1" title="::XDX::00000"><span style="-sec-ix-hidden: xdx2ixbrl0019">N/A</span></span></b></span></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b>(Address of Principal Executive Offices)</b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b>(Zip Code)</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Registrant&#8217;s telephone number, including
+area code: +<span id="xdx_905_edei--CityAreaCode_c20230629__20230629_zRj4X3qBnsjb"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:CityAreaCode">852</ix:nonNumeric></span> <span id="xdx_90A_edei--LocalPhoneNumber_c20230629__20230629_zzJW3gairOQb"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" name="dei:LocalPhoneNumber">3601 8363</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Not Applicable</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Former name or former address, if changed since
+last report)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Check the appropriate box below if the Form 8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2.
+below):</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td style="width: 24px"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90E_edei--WrittenCommunications_c20230629__20230629_zQboMWI08Pk5"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleanfalse" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></span></td>
+    <td><span style="font-size: 10pt">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90B_edei--SolicitingMaterial_c20230629__20230629_zypAqX8xcOF5"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleanfalse" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></span></td>
+    <td><span style="font-size: 10pt">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--PreCommencementTenderOffer_c20230629__20230629_zmrMnvhmNWtd"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleanfalse" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></span></td>
+    <td><span style="font-size: 10pt">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_909_edei--PreCommencementIssuerTenderOffer_c20230629__20230629_zmYoIn7kDR3"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleanfalse" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></span></td>
+    <td><span style="font-size: 10pt">Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Securities registered pursuant to Section 12(b) of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 32%; text-align: center"><span style="font-size: 10pt"><b>Title of each class</b></span></td>
+    <td style="white-space: nowrap; width: 2%; padding-bottom: 1.5pt">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 32%; text-align: center"><span style="font-size: 10pt"><b>Trading&#160;Symbol(s)</b></span></td>
+    <td style="white-space: nowrap; width: 2%; padding-bottom: 1.5pt">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 32%; text-align: center"><span style="font-size: 10pt"><b>Name of each exchange&#160;on which registered</b></span></td></tr>
+  <tr style="background-color: #CCEEFF">
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_900_edei--Security12bTitle_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_zcCzMpL1iXc7"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_OrdinaryShares0.001ParValueMember" name="dei:Security12bTitle">Ordinary Shares, $0.001 par value</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_902_edei--TradingSymbol_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_zjsO4wzNBhK"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_OrdinaryShares0.001ParValueMember" name="dei:TradingSymbol">AGBA</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_908_edei--SecurityExchangeName_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--OrdinaryShares0.001ParValueMember_zEtuoSyqh3z9"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_OrdinaryShares0.001ParValueMember" format="ixt-sec:exchnameen" name="dei:SecurityExchangeName">NASDAQ</ix:nonNumeric></span>&#160;Capital Market</b></span></td></tr>
+  <tr style="background-color: white">
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_900_edei--Security12bTitle_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zfQceai4B49j"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" name="dei:Security12bTitle">Warrants, each warrant exercisable for one-half of one Ordinary Share for $11.50 per full share</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90F_edei--TradingSymbol_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zysimlKi3QZ9"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" name="dei:TradingSymbol">AGBAW</ix:nonNumeric></span></b></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-size: 10pt"><b><span id="xdx_90A_edei--SecurityExchangeName_c20230629__20230629__us-gaap--StatementClassOfStockAxis__custom--WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember_zVTuV6P9JMtc"><ix:nonNumeric contextRef="From2023-06-292023-06-29_custom_WarrantsEachWarrantExercisableForOnehalfOfOneOrdinaryShareFor11.50PerFullShareMember" format="ixt-sec:exchnameen" name="dei:SecurityExchangeName">NASDAQ</ix:nonNumeric></span>&#160;Capital Market</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange
+Act of 1934 (17 CFR &#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Emerging growth company&#160;<span style="font-family: Times New Roman, Times, Serif"><span id="xdx_903_edei--EntityEmergingGrowthCompany_c20230629__20230629_zgVxD5Sf1h7d"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleantrue" name="dei:EntityEmergingGrowthCompany">&#9746;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section 13(a) of the Exchange Act.&#160;<span style="font-family: Times New Roman, Times, Serif"><span id="xdx_908_edei--EntityExTransitionPeriod_c20230629__20230629_zFVGqjBEObM7"><ix:nonNumeric contextRef="From2023-06-29to2023-06-29" format="ixt:booleanfalse" name="dei:EntityExTransitionPeriod">&#9744;</ix:nonNumeric></span></span>&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt"><span style="font-size: 10pt"><b>Item 1.02</b></span> <span style="font-size: 10pt"><b>Termination of a Material Definitive Agreement.</b></span></p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">On June 29, 2023, AGBA Group Holding Limited (&#8220;<span style="text-decoration: underline">AGBA</span>&#8221;
+or the &#8220;<span style="text-decoration: underline">Company</span>&#8221;) entered into an agreement to terminate that certain Forward Share Purchase Agreement (the &#8220;<span style="text-decoration: underline">Forward
+Purchase Agreement</span>&#8221;), dated November 9, 2022, by and among (i) AGBA (as successor-in-interest to AGBA Acquisition Limited, a
+British Virgin Islands business company) (&#8220;<span style="text-decoration: underline">AAL</span>&#8221;), (ii) TAG International Limited, a British Virgin Islands business
+company, TAG Asset Partners Limited, a British Virgin Islands business company and a wholly owned subsidiary of TAG International Limited,
+OnePlatform International Limited, TAG Asia Capital Holdings Limited, and TAG Holdings Limited, (collectively, &#8220;<span style="text-decoration: underline">Targets</span>&#8221;),
+(iii) Meteora Special Opportunity Fund I, LP, a Delaware limited partnership (&#8220;<span style="text-decoration: underline">MSOF</span>&#8221;), (iv) Meteora Select Trading
+Opportunities Master, LP, a Cayman Islands limited partnership (&#8220;<span style="text-decoration: underline">MSTO</span>&#8221;) and (v) Meteora Capital Partners, LP, a Delaware
+limited partnership (&#8220;<span style="text-decoration: underline">MCP</span>&#8221; and together with MSOF and MSTO, each individually an &#8220;<span style="text-decoration: underline">Investor</span>&#8221; and
+collectively, the &#8220;Investors&#8221;) effective the June 29, 2023 (the &#8220;<span style="text-decoration: underline">Termination Agreement</span>&#8221;). Pursuant to the
+Termination Agreement, the parties agreed that (a) the Company is not obligated to purchase the ordinary shares of the Company currently
+held by the Investors (the &#8220;<span style="text-decoration: underline">Shares</span>&#8221;), (b) the Investors shall have no obligation to sell the Shares to the Company,
+and (c) each Investor may dispose of the Shares held by it at such Investor&#8217;s discretion in the open market at any time, as follows:
+(i) for the three month period commencing on following the date of the Termination Agreement, at a sales price of not less than US$2.00
+per share; and (ii) thereafter, with no conditions or restrictions on the sales price.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">The foregoing descriptions of the Forward Purchase Agreement and the
+Termination Agreement do not purport to be complete and are qualified in their entirety by (i) the terms and conditions of the Forward
+Purchase Agreement, which was previously filed as Exhibit 10.1 to the Current Report on Form 8-K with the U.S. Securities and Exchange
+Commission by the Company (f/k/a AGBA Acquisition Limited) on November 9, 2022, and (ii) the Termination Agreement, which is attached
+hereto as Exhibit 10.1, each of which is incorporated by reference herein, respectively.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+<!-- Field: Page; Sequence: 2; Options: NewSection; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->1<!-- Field: /Sequence --></span></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white"><b>Item 9.01. Financial Statements and Exhibits</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">(d) Exhibits.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; background-color: white; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 10%"><span style="font-size: 10pt"><b>Exhibit&#160;No.</b></span></td>
+    <td style="white-space: nowrap; width: 1%">&#160;</td>
+    <td style="border-bottom: black 1.5pt solid; white-space: nowrap; width: 89%"><span style="font-size: 10pt"><b>Description</b></span></td></tr>
+  <tr style="vertical-align: top; background-color: rgb(204,238,255)">
+    <td><span style="font-size: 10pt">10.1</span></td>
+    <td>&#160;</td>
+    <td style="text-align: left"><span style="font-size: 10pt"><a href="ea181224ex10-1_agbagroup.htm">Termination of the Forward Share Purchase Agreement, dated June 29, 2023, by and among AGBA, TAG International Limited, TAG Asset Partners Limited, OnePlatform International Limited, TAG Asia Capital Holdings Limited, TAG Holdings Limited, Meteora Special Opportunity Fund I, LP, Meteora Select Trading Opportunities Master, LP, and Meteora Capital Partners, LP.</a></span></td></tr>
+  <tr style="vertical-align: top; background-color: White">
+    <td><span style="font-size: 10pt">104</span></td>
+    <td>&#160;</td>
+    <td style="text-align: justify"><span style="font-size: 10pt">Cover Page Interactive Data File (embedded within the Inline XBRL document)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white"></p>
+
+<!-- Field: Page; Sequence: 3; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->2<!-- Field: /Sequence --></span></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt; background-color: white"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">Pursuant to the requirements of the Securities
+Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">Date: June 30, 2023</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; background-color: white">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; background-color: white; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2"><span style="font-size: 10pt"><b>AGBA GROUP HOLDING LIMITED</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 60%">&#160;</td>
+    <td style="width: 4%">&#160;</td>
+    <td style="width: 36%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-size: 10pt">By:</span></td>
+    <td style="border-bottom: black 1.5pt solid"><span style="font-size: 10pt">/s/ Shu Pei Huang, Desmond</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-size: 10pt">Shu Pei Huang, Desmond</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-size: 10pt">Acting Group Chief Financial Officer</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center; background-color: white">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">3</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kN9qwjAUxp/AdzgUL11NKsro3VZUxnSKE7fb2J7OsDQpJ61/HmlvuTS1iLCVQE/yne/8viQIBsHczKRCgs/nzQK2WJRKVAgbzJFQp+g6kpfXGNx/g1/SViR05bedMTHOg84zDvnj3gm+9SgtZjGwyXDEhtEIOIv5BJ6WQa/RE6NzmaGupFAgdAZrMiVJrARd2glbcTbaFBeP2iFZaXQMPGSt/AMR4xG8maM4Gfq2sFgkQW/gv14wJ1OXDaa2lSlgqrBwLNtab8tHSX1P/CGouZmdivRwradnpFRasVc4M7TSeBAqX+WuWFEmtYv6fhDUaJyHY7ZGmtVK+bMlFnskN52zyAV9uqbuIANAh4FTuwW8gSA3BEbjQ8MCkzc1dDjws31L3yOhdO+fOyjYRvnjWndJLQsZ42tBO6Hq/zLew1zUvndBKQiOja+j/AJezLBe -->
+

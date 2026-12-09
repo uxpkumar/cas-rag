@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2021q4" xmlns:ref="http://www.xbrl.org/2006/ref" xmlns:us-gaap="http://fasb.org/us-gaap/2021-01-31" xmlns:us-roles="http://fasb.org/us-roles/2021-01-31" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2020-01-21" xmlns:country="http://xbrl.sec.gov/country/2021" xmlns:srt="http://fasb.org/srt/2021-01-31" xmlns:insw="http://intlseas.com/20230411">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html" />
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02A_US%2DGAAP%2D2021 -->
+<!-- Field: Set; Name: xdx; ID: xdx_038_insw_intlseas.com_20230411 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04D_20230411_20230411 -->
+<!-- Field: Set; Name: xdx; ID: xdx_054_edei%2D%2DEntityCentralIndexKey_0001679049 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_072_SO_T%2D%2D\DeptFiles%2DiXBRL 8%2DK Covers Templates\+++%2DROOT%2DElement%2D+++\DocumentInformationLineItems.xdxs -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityCentralIndexKey">0001679049</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="From2023-04-112023-04-11_custom_RightscommonstockMember" format="ixt:booleantrue" id="xdx2ixbrl0032" name="dei:NoTradingSymbolFlag">true</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="insw-20230411.xsd" xlink:type="simple" />
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="From2023-04-11to2023-04-11">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001679049</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-04-11</xbrli:startDate>
+        <xbrli:endDate>2023-04-11</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2023-04-112023-04-11_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001679049</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-04-11</xbrli:startDate>
+        <xbrli:endDate>2023-04-11</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2023-04-112023-04-11_custom_RightscommonstockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001679049</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">insw:RightscommonstockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2023-04-11</xbrli:startDate>
+        <xbrli:endDate>2023-04-11</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 14pt"><b>SECURITIES
+AND EXCHANGE COMMISSION</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 14pt"><b></b></span><b>WASHINGTON, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 14pt"><b>FORM
+<span id="xdx_902_edei--DocumentType_c20230411__20230411_zyY2W7bGChvd"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 14pt"><b></b></span><b>CURRENT REPORT</b></p>
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of The Securities
+Exchange act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<span id="xdx_90C_edei--DocumentPeriodEndDate_c20230411__20230411_zCiM4zu7ZCS4"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:datemonthdayyearen" name="dei:DocumentPeriodEndDate">April 11, 2023</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_905_edei--EntityRegistrantName_c20230411__20230411_zd76eOePZPHi"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityRegistrantName">INTERNATIONAL SEAWAYS, INC.</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact Name of Registrant as Specified in Charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90F_edei--EntityIncorporationStateCountryCode_c20230411__20230411_zHMpLFIKqFe9"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt-sec:edgarprovcountryen" name="dei:EntityIncorporationStateCountryCode">Marshall Islands</ix:nonNumeric></span></b></span></td>
+    <td style="text-align: center; width: 2%">&#160;</td>
+    <td style="width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_909_edei--EntityFileNumber_c20230411__20230411_zLYqtjQilp46"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityFileNumber">1-37836-1</ix:nonNumeric></span></b></span></td>
+    <td style="text-align: center; width: 2%">&#160;</td>
+    <td style="width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90F_edei--EntityTaxIdentificationNumber_c20230411__20230411_z9bIbX9AGtV"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityTaxIdentificationNumber">98-0467117</ix:nonNumeric></span></b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(State or other jurisdiction of<br />
+incorporation or organization)</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Commission File Number</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(I.R.S. Employer<br />
+Identification Number)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90B_edei--EntityAddressAddressLine1_c20230411__20230411_zz4CjIv4GYS4"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityAddressAddressLine1">600 Third Avenue</ix:nonNumeric></span>, <span id="xdx_90F_edei--EntityAddressAddressLine2_c20230411__20230411_zqUSS2v752Zd"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityAddressAddressLine2">39th Floor</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_904_edei--EntityAddressCityOrTown_c20230411__20230411_zBrSONM8C6Gb"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityAddressCityOrTown">New York</ix:nonNumeric></span>, <span id="xdx_90C_edei--EntityAddressStateOrProvince_c20230411__20230411_zAhXcR0G1GU6"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt-sec:stateprovnameen" name="dei:EntityAddressStateOrProvince">New York</ix:nonNumeric></span> <span id="xdx_90D_edei--EntityAddressPostalZipCode_c20230411__20230411_zqnhOqnILKYj"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:EntityAddressPostalZipCode">10016</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Address
+of Principal Executive Offices) (Zip Code)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(<span id="xdx_900_edei--CityAreaCode_c20230411__20230411_zWQeDWKvzB4f"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:CityAreaCode">212</ix:nonNumeric></span>) <span id="xdx_90D_edei--LocalPhoneNumber_c20230411__20230411_zw1UiD0xqEge"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" name="dei:LocalPhoneNumber">578-1600</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b></b><span style="font-size: 10pt">Registrant&#8217;s
+telephone number, including area code</span></p>
+
+<p style="background-color: #FFFFFF; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; color: #000000; margin-top: 0pt; margin-bottom: 0pt">Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: &#160;</p>
+
+
+<p style="background-color: #FFFFFF; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; color: #000000; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"></td><td style="width: 0.35in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_900_edei--WrittenCommunications_c20230411__20230411_z3ag1NvIZiVf"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:booleanfalse" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Written communications pursuant to Rule 425 under the
+Securities Act (17 CFR 230.425)</td>
+</tr></table>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; color: #000000; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"></td><td style="width: 0.35in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_905_edei--SolicitingMaterial_c20230411__20230411_zxia5Hr686mb"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:booleanfalse" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Soliciting material pursuant to Rule 14a-12 under the
+Exchange Act (17 CFR 240.14a-12)</td>
+</tr></table>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; color: #000000; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"></td><td style="width: 0.35in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_900_edei--PreCommencementTenderOffer_c20230411__20230411_z6mHbLbt3ro9"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:booleanfalse" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Pre-commencement communications pursuant to Rule 14d-2(b)
+under the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr></table>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; color: #000000; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"></td><td style="width: 0.35in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_90F_edei--PreCommencementIssuerTenderOffer_c20230411__20230411_zrJOSp6hJ2Xk"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:booleanfalse" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Pre-commencement communications pursuant to Rule 13e-4(c)
+under the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+
+<p style="background-color: #FFFFFF; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; color: #000000; margin-top: 0pt; margin-bottom: 0pt">Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: left; color: #000000; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: left; color: #000000; margin-top: 0pt; margin-bottom: 0pt">Emerging
+growth company <span style="font-family: Wingdings"><span id="xdx_908_edei--EntityEmergingGrowthCompany_c20230411__20230411_zQJtHaKEZT8g"><ix:nonNumeric contextRef="From2023-04-11to2023-04-11" format="ixt:booleanfalse" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: left; color: #000000; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; color: #000000; margin-top: 0pt; margin-bottom: 0pt">If
+an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for
+complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. <span style="font-family: Times New Roman, Times, Serif"><span style="font-family: Wingdings">&#168;</span></span></p>
+
+
+<p style="margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font-size: 10pt; text-align: left; margin-top: 0pt; margin-bottom: 0pt">Securities registered pursuant to Section&#160;12(b)
+of the Act:</p>
+
+<p style="margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+<tr style="vertical-align: top">
+    <td style="border-top: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center; width: 37%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Title
+    of each class</b></span></td>
+    <td style="border-top: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center; width: 24%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Symbol</b></span></td>
+    <td style="border: Black 1pt solid; text-align: center; width: 39%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Name
+    of each exchange on which registered</b></span></td></tr>
+<tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_909_edei--Security12bTitle_c20230411__20230411__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zZOCdObScCFj"><ix:nonNumeric contextRef="From2023-04-112023-04-11_us-gaap_CommonStockMember" name="dei:Security12bTitle">Common Stock (no par value)</ix:nonNumeric></span></span></td>
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_900_edei--TradingSymbol_c20230411__20230411__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zwFenN6ubUV6"><ix:nonNumeric contextRef="From2023-04-112023-04-11_us-gaap_CommonStockMember" name="dei:TradingSymbol">INSW</ix:nonNumeric></span></span></td>
+    <td style="border-right: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_906_edei--SecurityExchangeName_c20230411__20230411__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_z3C5MR4nSy1j"><ix:nonNumeric contextRef="From2023-04-112023-04-11_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" name="dei:SecurityExchangeName">New York Stock Exchange</ix:nonNumeric></span></span></td></tr>
+<tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_903_edei--Security12bTitle_c20230411__20230411__us-gaap--StatementClassOfStockAxis__custom--RightscommonstockMember_zlwKUHsyTyQk"><ix:nonNumeric contextRef="From2023-04-112023-04-11_custom_RightscommonstockMember" name="dei:Security12bTitle">Rights to Purchase Common Stock</ix:nonNumeric></span></span></td>
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif">N/A <span style="display: none; visibility: hidden"><span id="xdx_902_edei--NoTradingSymbolFlag_dxL_c20230411__20230411__us-gaap--StatementClassOfStockAxis__custom--RightscommonstockMember_zF2lnxebf1sj" style="display: none; visibility: hidden"><span style="-sec-ix-hidden: xdx2ixbrl0032">true</span></span></span></span></td>
+    <td style="border-right: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_907_edei--SecurityExchangeName_c20230411__20230411__us-gaap--StatementClassOfStockAxis__custom--RightscommonstockMember_z5cJyGjBGOwi"><ix:nonNumeric contextRef="From2023-04-112023-04-11_custom_RightscommonstockMember" format="ixt-sec:exchnameen" name="dei:SecurityExchangeName">New York Stock Exchange</ix:nonNumeric></span></span></td></tr>
+</table>
+<p style="margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 3pt; margin-bottom: 12pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="page-break-before: always; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: bold 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0"></td><td style="width: 1in"><b>Item 1.01</b></td><td><b>Entry into a Material Definitive Agreement</b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">On April 11, 2023, International
+Seaways, Inc. (the &#8220;Company&#8221;) amended and restated the Rights Agreement, dated as of May 8, 2022, by and between the Company
+and Computershare Trust Company, N.A., as rights agent, to increase the &#8220;Acquiring Person&#8221; trigger threshold from 17.5% to
+20%, extend the &#8220;Final Expiration Date&#8221; to April 10, 2026, increase the &#8220;Purchase Price&#8221; from $25 to $50 and include
+a qualifying offer provision with a shareholder redemption feature.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The description of the A&amp;R
+Rights Agreement (as defined in Item 3.03 below) set forth in Item 3.03 below is incorporated herein by reference. A copy of the A&amp;R
+Rights Agreement is filed as Exhibit 4.1 hereto and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: bold 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0"></td><td style="width: 1in"><b>Item 3.03</b></td><td><b>Material Modification of Rights of Security Holders </b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">On May 8, 2022, International
+Seaways, Inc. (the &#8220;Company&#8221;) entered into a shareholder rights plan in the form of a Rights Agreement (the &#8220;Original
+Rights Agreement&#8221;), between the Company and Computershare Trust Company, N.A., as rights agent. The Original Rights Agreement was
+approved by the board of directors (the &#8220;Board&#8221;) of the Company on May 6, 2022. In connection with the Rights Agreement, the
+Board authorized and declared a dividend distribution of one right (a &#8220;Right&#8221;) for each outstanding share of common stock,
+no par value, of the Company (the &#8220;Common Stock&#8221;). The dividend was payable on May 19, 2022 to stockholders of record at the
+close of business on such date (the &#8220;Record Date&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">On April 11, 2023, the Board
+approved the Amended &amp; Restated Rights Agreement (the &#8220;A&amp;R Rights Agreement&#8221;) with Computershare Trust Company, N.A.,
+as rights agent, which amends and restates the Original Rights Agreement in its entirety. Each Right entitles the registered holder to
+purchase from the Company one share of Common Stock at a purchase price of $50 per share, subject to adjustment as described in the A&amp;R
+Rights Agreement (the &#8220;Purchase Price&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">In general terms, the A&amp;R
+Rights Agreement implements substantially the same features and protective measures of the Original Rights Agreement (except as noted
+below) and includes the following revised or additional provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">extends the &#8220;Final Expiration Date&#8221; from May 7, 2023 to April 10, 2026;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">increases the beneficial ownership threshold at which a person becomes an &#8220;Acquiring Person&#8221;
+from 17.5% to 20%;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">increases the Purchase Price from $25 to $50; and</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">includes a qualifying offer provision and related stockholder redemption feature, as further described
+below and more specifically set forth in the A&amp;R Rights Agreement.</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The A&amp;R Rights Agreement
+is designed to make it more difficult for any individual stockholder or group of stockholders to gain control of the Company through open
+market accumulation without paying a control premium to all stockholders or by otherwise disadvantaging other stockholders. The Board
+adopted the Original Rights Agreement on May 9, 2022 in response to a rapid and significant accumulation of Company Common Stock by Famatown
+Finance Limited (&#8220;Famatown&#8221;), an affiliate of a Company competitor, and its affiliates. Famatown&#8217;s initial Schedule
+13D filed with the SEC on April 27, 2022 reported beneficial ownership by various Famatown affiliates of approximately 16.19% of the Company&#8217;s
+outstanding Common Stock.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The A&amp;R Rights Agreement
+includes an exception for certain &#8220;qualifying offers&#8221; that would not cause the Rights to become exercisable, such as fully
+financed tender offers or exchange offers meeting certain terms and conditions further described below (as well as any  combination of
+cash and stock meeting the conditions set forth in the A&amp;R Rights Agreement for both types of offers), in any case with such offer
+being made in respect of all outstanding shares of the Common Stock and held open for at least ninety (90) business days. This qualifying offer
+exception is designed to allow for bona fide offers of cash and/or stock while still ensuring that all of the Company&#8217;s shareholders
+receive fair and equal treatment in the event of any proposed takeover of the Company and guarding against abusive tactics to gain control
+of the Company without paying all shareholders a premium for that control.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 2; Options: NewSection; Value: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt">-<!-- Field: Sequence; Type: Arabic; Name: PageNo -->2<!-- Field: /Sequence -->-</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The Rights are issued pursuant
+to the A&amp;R Rights Agreement. The following is a summary of the principal terms of the A&amp;R Rights Agreement. The following summary
+is a general description only and is qualified in its entirety by the full text of the A&amp;R Rights Agreement, which has been filed
+as an exhibit to this Form 8-K. A copy of the A&amp;R Rights Agreement is available free of charge from the Company upon request.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">The Rights</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Currently, the Rights trade
+with, and are inseparable from, the Common Stock. The Rights are evidenced by the same stock certificates as the Common Stock (or the
+balances in the book-entry account system of the transfer agent for the Common Stock registered in the names of the holders of the Common
+Stock) and not by separate certificates (any such certificates, the &#8220;Rights Certificates&#8221;). The Rights will accompany all
+new shares of Common Stock the Company may issue in the future, as long as the A&amp;R Rights Agreement remains in effect.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Each Right will allow its
+holder to purchase Common Stock from the Company having a value (as determined pursuant to the A&amp;R Rights Agreement) equal to two
+times the exercise price of the Right, once the Rights become exercisable. Prior to exercise, the Right does not give its holder any dividend,
+voting, or liquidation rights.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Exercisability</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The Rights will not be exercisable
+until ten (10) business days after (a) the public announcement that a person or group has become an Acquiring Person by obtaining beneficial
+ownership of 20% or more of the Company&#8217;s outstanding Common Stock, (b)  the Board becomes aware of the existence of an Acquiring
+Person (the &#8220;Stock Acquisition Date&#8221;) or (c)  the commencement of, or announcement of an intention to make, a tender
+offer or exchange offer that would result in a person becoming an Acquiring Person. For purposes of the A&amp;R Rights Agreement, beneficial
+ownership is defined to include the ownership of derivative securities.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The date when the Rights become
+exercisable is the &#8220;Distribution Date.&#8221; Until that date, (i) the Rights will be evidenced by the Common Stock certificates
+or the balances in the book-entry account system of the transfer agent for the Common Stock registered in the names of the holders of
+the Common Stock, as applicable, (ii) any confirmation or written notices sent to holders of Common Stock in book-entry form and any new
+Common Stock certificates issued after the Rights Record Date will contain a notation incorporating the A&amp;R Rights Agreement by reference
+and (iii) the transfer of Common Stock outstanding will also constitute the transfer of the Rights associated with such shares of Common
+Stock. The Company reserves the right to require prior to the occurrence of a Flip In or Flip Over (as discussed below) that, upon any
+exercise of Rights, a number of Rights be exercised so that only whole shares of Common Stock will be issued.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Consequences of a Person
+or Group Becoming an Acquiring Person</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Flip
+In. </i></span>In the event that a person becomes an Acquiring Person, (i) each holder of a Right, other than Rights that are or were
+beneficially owned by an Acquiring Person (or an Affiliate or Associate thereof (as such terms are defined in the A&amp;R Rights Agreement)),
+will thereafter have the right to receive, upon exercise, Common Stock (or, in certain circumstances, cash, property or other securities
+of the Company) having a value (as determined pursuant to the A&amp;R Rights Agreement) equal to two times the exercise price of the Right
+and (ii) all Rights that are, or (under certain circumstances specified in the A&amp;R Rights Agreement) were, beneficially owned by any
+Acquiring Person or Affiliates or Associates thereof will be null and void.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Flip
+Over</i></span>. In the event that a person becomes an Acquiring Person and (i) the Company engages in a merger or other business combination
+transaction in which the Company is not the surviving corporation, (ii) the Company engages in a merger or other business combination
+transaction in which the Company is the surviving corporation and the Common Stock of the Company is changed or exchanged or (iii) 50%
+or more of the Company&#8217;s assets (measured by book value), cash flow or earning power is sold or transferred, each holder of a Right
+(except Rights which have previously been voided as set forth above) shall thereafter have the right to receive, upon exercise, Common
+Stock of the acquiring company having a value equal to two times the exercise price of the Right.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 3; Value: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt">-<!-- Field: Sequence; Type: Arabic; Name: PageNo -->3<!-- Field: /Sequence -->-</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Exchange</i></span>.
+After a person or group becomes an Acquiring Person, but before an Acquiring Person owns 50% or more of the Common Stock, our Board of
+Directors may exchange all or part of the Rights (other than Rights owned by such person or group which have become null and void), in
+whole or in part, for Common Stock at an exchange ratio of one share of Common Stock per Right (subject to adjustment).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Expiration</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The Rights will expire no
+later than April 10, 2026, unless the A&amp;R Rights Agreement is earlier terminated or such date is extended or the Rights are earlier
+redeemed or exchanged by the Company.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Redemption</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">At any time prior to the earlier
+of (i) the Stock Acquisition Date (or, if the Stock Acquisition Date has occurred prior to the Rights Record Date, the Rights Record Date)
+and (ii) the expiration date of the A&amp;R Rights Agreement, the Company may redeem the Rights in whole, but not in part, at a price
+of $0.001 per Right (payable in cash, Common Stock or other consideration deemed appropriate by the Board) or amend the A&amp;R Rights
+Agreement to change the expiration date to another date, including without limitation an earlier date. Immediately upon the action of
+the Board ordering redemption of the Rights, the Rights will terminate and the only right of the holders of Rights will be to receive
+the $0.001 redemption price.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Qualifying Offer</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The Rights would also not
+interfere with any fully financed tender offer, exchange offer of common stock of the offeror meeting certain terms and conditions further
+described below, or a combination thereof, in each case for all outstanding shares of our Common Stock at the same per share consideration,
+remaining open for a minimum of ninety (90) business days, subject to a minimum condition of acceptance by a majority of the outstanding shares
+of our Common Stock and providing for a twenty (20)-business day &#8220;subsequent offering period&#8221; after consummation (such offers, as determined
+by a majority of independent directors, are referred to as &#8220;qualifying offers&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">If an offer includes shares
+of common stock of the offeror, the Rights would not interfere with such offer if:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">any non-cash consideration consists solely of freely-tradeable common stock of a publicly traded corporation&#894;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">such common stock is listed or admitted to trading on the New York Stock Exchange, Nasdaq Global Select
+Market or Nasdaq Global Market&#894;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">the offeror has already received stockholder approval to issue such common stock prior to the commencement
+of such offer or no such approval is or will be required&#894;</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">the offeror has no other class of voting stock outstanding at the time of the commencement, during the
+term or upon completion of such offer&#894; and</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0.5in"></td><td style="width: 0.25in"><span style="font-family: Symbol; font-size: 10pt">&#183;</span></td><td style="text-align: justify">the offeror meets the registrant eligibility requirements for use of a registration statement on Form
+S-3 (or its equivalent for foreign private issuers) for registering securities under the Securities Act of 1933, as amended, including
+the filing of all reports required to be filed pursuant to the Exchange Act in a timely manner during the twelve (12) calendar months prior to
+the date of commencement, and throughout the term, of such offer.</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">In the event the Company receives
+a qualifying offer and the Board of Directors has not redeemed the Rights prior to the consummation of such offer, or called a special
+meeting for stockholders to vote on whether to exempt the qualifying offer from the terms of the A&amp;R Rights Agreement within ninety
+(90) business days following the commencement of such offer, and if, within ninety (90) to one hundred and twenty (120) business days
+following commencement of such qualifying offer, the Company receives a notice in compliance with the A&amp;R Rights Agreement from holders
+of record (or their duly authorized proxy) of at least 10% of the Common Stock (excluding shares beneficially owned by the offeror and
+its affiliates and associates) requesting a special meeting to vote on a resolution to exempt the qualifying offer (the &#8220;Qualifying
+Offer Resolution&#8221;) from the terms of the A&amp;R Rights Agreement, then the Board must call and hold such a special meeting by the
+ninetieth (90th) business day following receipt of the stockholder notice (the &#8220;Outside Meeting Date&#8221;). If prior to holding a vote on
+the Qualifying Offer Resolution at the special meeting, the Company enters into an agreement conditioned on the approval by holders of
+a majority of the outstanding Common Stock with respect to a share exchange, one-step merger, tender offer and back-end merger, consolidation,
+recapitalization, reorganization, business combination or a similar transaction involving the Company or the direct or indirect acquisition
+of more than 50% of the Company&#8217;s consolidated total assets or earning power, the Outside Meeting Date may be extended by the Board
+so that stockholders vote on whether to exempt the qualifying offer at the same time as they vote on such agreement.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 4; Value: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt">-<!-- Field: Sequence; Type: Arabic; Name: PageNo -->4<!-- Field: /Sequence -->-</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">If the Board does not hold
+the special meeting of stockholders by the Outside Meeting Date to vote on the exemption of the qualifying offer, the qualifying offer
+will be deemed exempt from the A&amp;R Rights Agreement ten (10) business days after the Outside Meeting Date. If the Board does hold a special
+meeting and stockholders vote at such meeting in favor of exempting the qualifying offer from the terms of the A&amp;R Rights Agreement,
+the qualifying offer will be deemed exempt from the A&amp;R Rights Agreement ten (10) business days after the votes are certified as official
+by the inspector of elections. Subject to the terms of the A&amp;R Rights Agreement, the consummation of the qualifying offer will not
+cause the offeror or its affiliates or associates to become an Acquiring Person, and the Rights will immediately expire upon consummation
+of the qualifying offer.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Anti-Dilution</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The Purchase Price payable,
+and the number of shares of Common Stock or other securities or property issuable, upon exercise of the Rights are subject to adjustment
+from time to time to prevent dilution (i) in the event of a stock dividend on, or a subdivision, combination or reclassification of, the
+Common Stock, (ii) if holders of the Common Stock are granted certain rights or warrants to subscribe for Common Stock or convertible
+securities at less than the current market price of the Common Stock, or (iii) upon the distribution to holders of the Common Stock of
+evidences of indebtedness or assets (excluding regular quarterly cash dividends) or of subscription rights or warrants (other than those
+referred to above).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="text-decoration: underline">Amendments</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Any of the provisions of the
+A&amp;R Rights Agreement may be amended by the Board prior to the Stock Acquisition Date. After the Stock Acquisition Date, the provisions
+of the A&amp;R Rights Agreement may only be amended by the Board in order to cure any ambiguity, to correct any defect or inconsistency
+or to make changes which do not adversely affect the interests of holders of Rights.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">The A&amp;R Rights Agreement&#160;is
+attached hereto as Exhibit 4.1 and is incorporated herein by reference. The foregoing description of the Rights is qualified in its entirety
+by reference to such exhibit.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 5; Value: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt">-<!-- Field: Sequence; Type: Arabic; Name: PageNo -->5<!-- Field: /Sequence -->-</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: bold 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0"></td><td style="width: 1in"><b>Item 9.01</b></td><td><b>Financial Statements and Exhibits.</b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: bold 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>(d) Exhibits</b></p>
+
+<p style="font: bold 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; width: 10%"><b>Exhibit No.</b></td>
+    <td style="padding-bottom: 1pt; width: 2%">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; width: 88%"><b>Description</b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2312142d1_ex4-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">4.1</span></a></td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><a href="tm2312142d1_ex4-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Amended and Restated Rights Agreement, dated as of April 11, 2023, between International Seaways, Inc. and Computershare Trust Company, N.A., a federally chartered trust company, as Rights Agent, which includes the Form of Right Certificate as Exhibit A and the Summary of Rights to Purchase Common Stock as Exhibit B.</span></a></td></tr>
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt">&#160;</td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">104</span></td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Cover Page Interactive Data File (embedded within the Inline XBRL document)</span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 6; Value: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt">-<!-- Field: Sequence; Type: Arabic; Name: PageNo -->6<!-- Field: /Sequence -->-</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: bold 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: bold 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Pursuant to the requirements of the Securities
+Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr style="vertical-align: top; background-color: white">
+<td>&#160;</td>
+<td colspan="3" style="text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">INTERNATIONAL&#160;SEAWAYS,&#160;INC.</span></td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td>&#160;</td>
+<td colspan="3" style="text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Registrant)</span></td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td>&#160;</td>
+<td colspan="3">&#160;</td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td>&#160;</td>
+<td colspan="3">&#160;</td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td style="text-align: justify">Date: April 11, 2023</td>
+<td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By</span>:</td>
+<td colspan="2" style="border-bottom: Black 1pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/ James D. Small III</span></td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td>&#160;</td>
+<td>&#160;</td>
+<td>Name:</td>
+<td>James D. Small III</td></tr>
+<tr style="vertical-align: top; background-color: white">
+<td style="width: 50%">&#160;</td>
+<td style="width: 3%">&#160;</td>
+<td style="width: 5%">Title:</td>
+<td style="width: 42%">Chief Administrative Officer, Senior Vice President, Secretary and General Counsel</td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 7; Options: NewSection Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="font-size: 10pt; text-align: center; margin-top: 0pt; margin-bottom: 0pt"></p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<script type="text/javascript"  src="/-fumFCAicAQwPe6iNw/uh9VhNwwV0NmmcYJL3/NwduM1NO/MmU/_cxFNPyk"></script></body>
+</html>
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJx1kNFKwzAUhp+g73AoeDe6prU4ejerDrEboxsiiBexPZthTU5J0ukeybc0TR1eqCEQTs73nT8kDCfhgu5EixqerqsStii7lluECneoUdXoiOL+IQd3VrgXxmqurC/PYkHOQedkEbuqXcOjR2GwySFOp+xymqTAWJ7NYL4Mg6FfkNqJBpUVvAWuGlhr6rRAy/VpnLDlH6RInnzUI2ojSOXAonhsf0ISswRWdOTvpA8GyrIIg4lfQbjQ1HdDTG8sSbhtUbosM6o/2z+l9ky+IotmFmVr1LVjN6gE6ZsekzhJlyhfUTs2dkXM5t9vcPQFjCB4HZoeYRDgeVRe/giqxP7NmpqkJOUu6sM/00du+F0HwmYgf439Av0JgtE= -->
